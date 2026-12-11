@@ -35,4 +35,7 @@ deodex "$LIB" work/smali_lib
 echo "== merge"
 cp -rn work/smali_lib/. work/smali_app/   # the app's own copy wins on duplicates
 cp -r work/smali_app work/app/smali
+# Clean copy: every build starts from it (scripts/build.sh), so patches and features never
+# accumulate, and turning a feature off really removes it.
+cp -r work/app work/pristine
 echo "work/app ready: $(find work/app/smali -name '*.smali' | wc -l) classes"

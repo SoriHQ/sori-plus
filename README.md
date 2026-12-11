@@ -1,18 +1,48 @@
-# musicport
+# musicport-plus
 
-Patch tooling that ports Samsung's 2014 **Music** app (Galaxy Grand Prime / Core Prime,
-Android 4.4) to current Android, so it runs on any phone with Android 7 or newer, Samsung or not.
+Samsung's 2014 **Music** app (Galaxy Grand Prime / Core Prime), ported to current Android
+**with extra features**. This is a fork of [musicport](https://github.com/akkun64/musicport),
+the faithful port: everything below "Features" also applies here, and features are layered on
+top as self-contained folders in [`features/`](features/).
 
-It is a port, not a remake: the app runs Samsung's original code and resources, deodexed from
-the phone's firmware, with targeted patches and a small compatibility layer for everything that
-changed in Android since KitKat.
+Builds install as the same app as musicport (`com.sec.android.app.music.legacy`), so with the
+same signing key they update it in place and keep your library, playlists and play counts.
+
+## Added features
+
+| Feature | What it does |
+| --- | --- |
+| [dark-theme](features/dark-theme/) | Dark library, settings and dialogs (the player was already dark) |
+
+Turn features on or off in [`features/enabled.txt`](features/enabled.txt), then `make build`.
+
+### Writing a feature
+
+Create `features/<name>/` with any of:
+
+- `res/`: resource files copied over the app's `res/` (new files or whole-file replacements)
+- `java/`: Java sources compiled into the app (Java 8, Android SDK only)
+- `patch.py`: a function `apply(lib)` that edits the decoded app. `lib`
+  ([`scripts/patch/lib.py`](scripts/patch/lib.py)) has `replace_once`, `replace_all`,
+  `set_resource` and `insert_at_method_start`. Each one fails the build if its target isn't
+  found, so a feature can't stop applying without anyone noticing.
+
+Then add the folder name to `features/enabled.txt`. Every build starts from the clean decoded
+app (`work/pristine`, made by `make prepare`), so editing or disabling a feature takes effect
+on the next `make build`.
+
+### Pulling in port fixes
+
+```sh
+git fetch upstream && git merge upstream/main
+```
 
 > [!IMPORTANT]
 > **This repository contains no Samsung code.** It holds only the build scripts, the patches and
 > the compatibility shim. To build the app you need the original files from a device or firmware
 > you own. The APK you build is for your own use: don't redistribute it.
 
-## Features
+## Port features
 
 Everything in the original app works on the phones tested so far (Android 15 and 16):
 

@@ -17,7 +17,7 @@ out=$(mktemp -d); trap 'rm -rf "$out"' EXIT
 javac -source 8 -target 8 -bootclasspath "$AJ" -Xlint:-options -nowarn -d "$out" $(find shim/src -name '*.java')
 
 echo "== python"
-python3 -m py_compile scripts/patch/*.py scripts/dev/*.py
+python3 -m py_compile scripts/*.py scripts/patch/*.py scripts/dev/*.py features/*/patch.py
 
 echo "== shell"
 for f in scripts/*.sh scripts/dev/*.sh; do bash -n "$f"; done
