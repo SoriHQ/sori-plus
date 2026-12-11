@@ -1,0 +1,26 @@
+# Samsung's proprietary files and anything derived from them: never commit these.
+/input/
+/work/
+/build/
+*.apk
+*.odex
+*.oat
+*.vdex
+*.dex
+
+# Downloaded tools (scripts/fetch-tools.sh)
+/tools/
+
+# Signing keys
+/keys/
+*.jks
+*.keystore
+
+# Local / editor
+.claude/
+.idea/
+.vscode/
+*.iml
+__pycache__/
+*.pyc
+.DS_Store
