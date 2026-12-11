@@ -75,6 +75,15 @@ album art to the screen, centres it above the title, and keeps the lyrics aligne
 included because smallest-width takes precedence over width and height in resource matching:
 without it, these sets would lose to the original `values-sw320dp-hdpi`.
 
+The original landscape player was made for 640×360dp. It had a small album column, a "Suggestions
+for you" strip that the lyrics were drawn over, and only prev/play/next, which were pinned 233dp
+down, leaving a third of a modern phone's screen empty. `landscape_player.py` replaces
+`layout-land/music_player.xml` with a two-pane version of the portrait player built from the same
+parts, so every control behaves the same: the album art on the left, with the lyrics and queue
+over it; the header, titles, option row, seek bar and full control row on the right. It also
+generates `values-sw320dp-hNNNdp-land` sets that size the art to the screen height. The player
+code skips the suggestions strip when its views are absent, as it does in portrait.
+
 ## Alarms
 
 From API 19 on, `AlarmManager.set` is inexact, so the sleep timer could fire minutes late. The

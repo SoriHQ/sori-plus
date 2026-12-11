@@ -15,6 +15,7 @@ scripts/
     rewrite_smali.py       framework API -> shim redirections
     patch_project.py       manifest, apktool.yml, provider authorities
     screen_sizes.py        full-player sizes per screen size
+    landscape_player.py    two-pane landscape full player
     fixes.py               targeted smali fixes
   dev/                   device testing helpers (adb)
 shim/src/                Java compatibility layer, compiled into the app

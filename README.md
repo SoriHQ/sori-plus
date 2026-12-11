@@ -115,7 +115,8 @@ in Samsung's music library, which on the phone lived in the framework.
 2. **`scripts/patch/patch_project.py`** updates the manifest: new package and provider
    authorities, target SDK 24, modern permissions, and a launcher activity that requests runtime
    permissions.
-3. **`scripts/patch/screen_sizes.py`** generates size-based resources for the full player.
+3. **`scripts/patch/screen_sizes.py`** generates size-based resources for the full player, and
+   **`scripts/patch/landscape_player.py`** replaces the landscape player with a two-pane layout.
 4. **`scripts/patch/fixes.py`** applies targeted smali fixes found while running the app on
    modern Android. Each one fails the build if its target code isn't found.
 5. **`shim/`** is the Java compatibility layer: it is compiled, converted to smali and added to

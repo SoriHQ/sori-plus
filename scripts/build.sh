@@ -43,6 +43,7 @@ java -jar tools/baksmali.jar d build/shim/dex/classes.dex -o "$APP/smali"
 python3 scripts/patch/rewrite_smali.py "$APP/smali" >/dev/null
 python3 scripts/patch/patch_project.py "$APP" >/dev/null
 python3 scripts/patch/screen_sizes.py "$APP"
+python3 scripts/patch/landscape_player.py "$APP"
 python3 scripts/patch/fixes.py "$APP/smali"
 python3 scripts/features.py "$APP"
 
