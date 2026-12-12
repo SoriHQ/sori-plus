@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="drm_can_use_n_times">
+        <item quantity="other">您可以使用%1$s %2$d次。</item>
+        <item quantity="one">您可以使用%s 1次。</item>
+    </plurals>
+    <plurals name="n_tracks_deleted_msg">
+        <item quantity="other">将删除 %d 首曲目。</item>
+        <item quantity="one">将删除 1 首曲目。</item>
+    </plurals>
+    <plurals name="n_playlists_deleted_msg">
+        <item quantity="other">%d 个播放列表将被删除。</item>
+        <item quantity="one">将删除 1 个播放列表。</item>
+    </plurals>
+    <plurals name="n_albums_deleted_msg">
+        <item quantity="other">%d张专辑将被删除。</item>
+        <item quantity="one">将删除 1 个相册。</item>
+    </plurals>
+    <plurals name="n_artists_deleted_msg">
+        <item quantity="other">将删除选中艺术家的所有曲目。</item>
+        <item quantity="one">将删除选中艺术家的所有曲目。</item>
+    </plurals>
+    <plurals name="n_folders_deleted_msg">
+        <item quantity="other">选中文件夹将被删除。</item>
+        <item quantity="one">选中文件夹将被删除。</item>
+    </plurals>
+    <plurals name="n_genres_deleted_msg">
+        <item quantity="other">将删除选中流派的所有曲目。</item>
+        <item quantity="one">将删除选中流派的所有曲目。</item>
+    </plurals>
+    <plurals name="n_composers_deleted_msg">
+        <item quantity="other">将删除选中作曲家的所有曲目。</item>
+        <item quantity="one">将删除选中作曲家的所有曲目。</item>
+    </plurals>
+    <plurals name="NNNtrack">
+        <item quantity="other">%d首曲目</item>
+        <item quantity="one">%d 曲首目</item>
+    </plurals>
+    <plurals name="NNNplaylist">
+        <item quantity="other">%d 个播放列表</item>
+        <item quantity="one">1 个播放列表</item>
+    </plurals>
+    <plurals name="NNNalbum">
+        <item quantity="other">%d张专辑</item>
+        <item quantity="one">1张专辑</item>
+    </plurals>
+    <plurals name="NNNartist">
+        <item quantity="other">%d 位艺术家</item>
+        <item quantity="one">1 个歌唱艺术家</item>
+    </plurals>
+    <plurals name="NNNgenre">
+        <item quantity="other">%d 种流派</item>
+        <item quantity="one">1 个流派</item>
+    </plurals>
+    <plurals name="NNNfolder">
+        <item quantity="other">%d 个文件夹</item>
+        <item quantity="one">1个文件夹</item>
+    </plurals>
+    <plurals name="NNNcomposer">
+        <item quantity="other">%d 位作曲家</item>
+        <item quantity="one">1 个作曲家</item>
+    </plurals>
+    <plurals name="NNNyear">
+        <item quantity="other">%d 个年份</item>
+        <item quantity="one">1 年</item>
+    </plurals>
+    <plurals name="NNNtrackstoplaylist">
+        <item quantity="other">%d 首曲目已添加至播放列表</item>
+        <item quantity="one">已添加 1 首曲目至播放列表</item>
+    </plurals>
+    <plurals name="NNNtracksdeleted">
+        <item quantity="other">%d 首曲目已删除</item>
+        <item quantity="one">1 首曲目已删除</item>
+    </plurals>
+    <plurals name="NNNitemssdeleted">
+        <item quantity="other">已删除%d个项目</item>
+        <item quantity="one">已删除1个项目</item>
+    </plurals>
+    <plurals name="NNNtracksremoved">
+        <item quantity="other">%d 首曲目已移除</item>
+        <item quantity="one">1 首曲目已移除</item>
+    </plurals>
+    <plurals name="NNNtrackstonowplaying">
+        <item quantity="other">%d 首曲目已添加至正在播放中的列表</item>
+        <item quantity="one">1 首曲目已添加至正在播放中的列表</item>
+    </plurals>
+    <plurals name="NNNtrackstofavorite">
+        <item quantity="other">%d 首曲目已添加至收藏夹</item>
+        <item quantity="one">1 首曲目已添加至收藏夹</item>
+    </plurals>
+    <plurals name="NNNsometrackstofavorite">
+        <item quantity="other">%d 首曲目已添加至收藏夹。已在收藏夹中的曲目不会添加。</item>
+        <item quantity="one">1 首曲目已添加至收藏夹。已在收藏夹中的曲目不会添加。</item>
+    </plurals>
+    <plurals name="NNNtracksfromfavorite">
+        <item quantity="other">%d 首曲目已从收藏夹移除</item>
+        <item quantity="one">1 首曲目已从收藏夹移除</item>
+    </plurals>
+</resources>

@@ -3,27 +3,19 @@ SERIAL ?=
 ADB := adb $(if $(SERIAL),-s $(SERIAL))
 PKG := com.sori.music
 
-.PHONY: help tools pull prepare build debug install run clean distclean check
+.PHONY: help tools build debug install run clean distclean check
 
 help:
 	@echo "make tools      download the pinned apktool/baksmali into tools/"
-	@echo "make pull       copy the stock app + framework from a connected device into input/"
-	@echo "make prepare    decode and deodex input/ into work/app"
-	@echo "make build      patch work/app and build build/Sori.apk"
+	@echo "make build      build build/Sori.apk from app/, shim/ and java/"
 	@echo "make debug      same, but debuggable (adb run-as can read the app's database)"
 	@echo "make install    install the APK on a device (SERIAL=<adb serial> to pick one)"
 	@echo "make run        launch the app on the device"
-	@echo "make check      compile the shim and the patch scripts (no input files needed)"
-	@echo "make clean      remove build/   |   make distclean  also remove work/ and tools/"
+	@echo "make check      compile the shim and java/, syntax-check the scripts"
+	@echo "make clean      remove build/   |   make distclean  also remove tools/"
 
 tools:
 	scripts/fetch-tools.sh
-
-pull:
-	scripts/pull-device-files.sh $(SERIAL)
-
-prepare: tools
-	scripts/prepare.sh
 
 build:
 	scripts/build.sh
@@ -44,4 +36,4 @@ clean:
 	rm -rf build
 
 distclean: clean
-	rm -rf work tools
+	rm -rf tools

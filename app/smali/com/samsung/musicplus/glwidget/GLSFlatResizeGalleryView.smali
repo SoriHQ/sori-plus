@@ -1,0 +1,36 @@
+.class public Lcom/samsung/musicplus/glwidget/GLSFlatResizeGalleryView;
+.super Lcom/samsung/musicplus/glwidget/GLGallerySurfaceView;
+.source "GLSFlatResizeGalleryView.java"
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .registers 4
+    .param p1, "context"    # Landroid/content/Context;
+
+    .prologue
+    .line 30
+    const/4 v0, 0x0
+
+    const-class v1, Lcom/samsung/musicplus/glwidget/layout/FlatResizeLayout;
+
+    invoke-direct {p0, p1, v0, v1}, Lcom/samsung/musicplus/glwidget/GLGallerySurfaceView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;Ljava/lang/Class;)V
+
+    .line 31
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .registers 4
+    .param p1, "context"    # Landroid/content/Context;
+    .param p2, "attrs"    # Landroid/util/AttributeSet;
+
+    .prologue
+    .line 34
+    const-class v0, Lcom/samsung/musicplus/glwidget/layout/FlatResizeLayout;
+
+    invoke-direct {p0, p1, p2, v0}, Lcom/samsung/musicplus/glwidget/GLGallerySurfaceView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;Ljava/lang/Class;)V
+
+    .line 35
+    return-void
+.end method

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/normal_list_two_line_height" android:paddingStart="@dimen/list_item_padding_side" android:paddingEnd="@dimen/list_item_padding_side"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/albumart" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/list_item_padding_side" style="@style/ListAlbumArt.Device" />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/text3" android:layout_toRightOf="@id/albumart" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/list_text1_margin_right">
+        <TextView android:id="@id/text1" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.ListItem.Line1" />
+        <TextView android:id="@id/text2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Text.ListItem.Line2" />
+    </LinearLayout>
+    <TextView android:id="@id/text3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/list_text1_margin_right" style="@style/Text.ListItem.Line2" />
+</RelativeLayout>

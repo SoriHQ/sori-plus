@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="music_player_album_height">472.0dip</dimen>
+    <dimen name="music_player_fullplay_view_width">512.0dip</dimen>
+    <dimen name="music_player_view_head_height">48.0dip</dimen>
+    <dimen name="music_player_option_view_height">92.0dip</dimen>
+    <dimen name="music_player_option_view_margin_top">8.0dip</dimen>
+    <dimen name="music_player_seekbar_margin_top">44.0dip</dimen>
+    <dimen name="music_player_view_lyric_view_padding_top">38.0dip</dimen>
+    <dimen name="music_player_control_margin_bottom">22.0dip</dimen>
+</resources>

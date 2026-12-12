@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="48.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/list_shuffle_text_size" android:textColor="@color/list_shuffle_item_text_color" android:ellipsize="end" android:gravity="center" android:id="@id/shuffle_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="16.0dip" />
+    <ImageView android:id="@id/shuffle_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/list_shuffle_icon" android:layout_marginStart="6.0dip" />
+</LinearLayout>

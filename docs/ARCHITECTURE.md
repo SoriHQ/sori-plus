@@ -2,24 +2,23 @@
 
 How the port works, and why some non-obvious decisions were made.
 
-## Pipeline
+## Source and build
 
 ```
-input/ (from the phone)          work/ (local, never committed)          build/
-SamsungMusic_20_ESS.apk  ──apktool d──▶ work/app/res, AndroidManifest.xml
-SamsungMusic_20_ESS.odex ─baksmali──▶ work/smali_app ┐
-samsung_library_music_ess.odex ─────▶ work/smali_lib ┴─merge─▶ work/app/smali
-                                                        │
-            shim/ (Java) ─javac─d8─baksmali─────────────┤
-            scripts/patch/*.py ─────────────────────────┤
-                                                        ▼
-                                          apktool b ─ zipalign ─ apksigner ─▶ Sori.apk
+app/ (Samsung's app, ported: apktool source) ──copy──▶ build/app ┐
+shim/ (our Java) ─javac─d8─baksmali─────────────────────────────┤
+                                                                 ▼
+                                        apktool b ─ zipalign ─ apksigner ─▶ build/Sori.apk
 ```
+
+`app/` started as the stock app decoded and deodexed from the phone's firmware, then patched by
+scripts. Those scripts did their work once and were removed when `app/` was added. They are in the
+git history. The notes below explain how `app/` got to its current state.
 
 - **Deodexing.** The app shipped as a KitKat (Dalvik) odex, optimised against the phone's
   framework. baksmali 2.1.3 needs that framework and its boot classpath to resolve the quickened
   instructions. Newer baksmali versions mis-resolve some of this app's instructions. One
-  instruction can't be resolved at all and is fixed in `fixes.py`.
+  instruction couldn't be resolved at all and was fixed by hand.
 - **Samsung's music library.** `samsung_library_music_ess` was a shared library in the phone's
   framework. Its classes are merged into the app, and the `<uses-library>` entry is dropped.
 - **Target SDK 24.** That is the lowest version current Android installs without complaint. It
@@ -28,8 +27,8 @@ samsung_library_music_ess.odex ─────▶ work/smali_lib ┴─merge─�
 
 ## Compatibility shim
 
-Framework APIs that are TouchWiz-only, removed or hidden are rewritten by `rewrite_smali.py` to
-static methods in `com.sori.shim.S`. They are named `<Owner>_<member>`, and instance
+Calls in `app/smali` to framework APIs that are TouchWiz-only, removed or hidden were redirected
+to static methods in `com.sori.shim.S`. They are named `<Owner>_<member>`, and instance
 methods take the receiver as their first argument. Most become a safe default or a public
 equivalent. Some do real work:
 
@@ -70,18 +69,18 @@ keeps that split:
 ## Screen sizes
 
 The full player's dimensions were made for a 360×615dp screen and chosen by density only.
-`screen_sizes.py` generates portrait `values-sw320dp-wNNNdp-hNNNdp` sets. Each one sizes the
+`app/res` has generated portrait `values-sw320dp-wNNNdp-hNNNdp` sets. Each one sizes the
 album art to the screen, centres it above the title, and keeps the lyrics aligned. `sw320dp` is
 included because smallest-width takes precedence over width and height in resource matching:
 without it, these sets would lose to the original `values-sw320dp-hdpi`.
 
 The original landscape player was made for 640×360dp. It had a small album column, a "Suggestions
 for you" strip that the lyrics were drawn over, and only prev/play/next, which were pinned 233dp
-down, leaving a third of a modern phone's screen empty. `landscape_player.py` replaces
-`layout-land/music_player.xml` with a two-pane version of the portrait player built from the same
+down, leaving a third of a modern phone's screen empty. `layout-land/music_player.xml` is now a
+two-pane version of the portrait player built from the same
 parts, so every control behaves the same: the album art on the left, with the lyrics and queue
-over it; the header, titles, option row, seek bar and full control row on the right. It also
-generates `values-sw320dp-hNNNdp-land` sets that size the art to the screen height. The player
+over it; the header, titles, option row, seek bar and full control row on the right. Generated
+`values-sw320dp-hNNNdp-land` sets that size the art to the screen height. The player
 code skips the suggestions strip when its views are absent, as it does in portrait.
 
 ## Alarms

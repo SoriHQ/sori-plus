@@ -246,7 +246,7 @@ public final class S {
     public static final String OWN_AUTHORITY = "com.sori.music.library";
 
     public static boolean Members_moveItem(ContentResolver res, long playlistId, int from, int to) {
-        if (android.provider.MediaStore.Audio.Playlists.Members.moveItem(res, playlistId, from, to)) return true;
+        if (com.sori.plus.PlaylistProvider.moveItem(res, playlistId, from, to)) return true;
         // Stock MediaStore refuses member moves without audio write access: reorder the file.
         try {
             java.util.ArrayList<Long> ids = playlistAudioIds(res, playlistId);

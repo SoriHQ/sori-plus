@@ -4,30 +4,26 @@
 
 ```
 Makefile                 entry point (make help)
-config/device.conf       source-device settings (API level, file names, boot classpath)
+app/                     the ported app, apktool source (Samsung's code and resources)
+  AndroidManifest.xml
+  apktool.yml            package name, SDK levels, files to keep uncompressed
+  res/                   resources
+  smali/                 the app's code, disassembled
+shim/src/                our Java compatibility layer (com.sori.shim), compiled into the app
+java/                    the sori-plus code (com.sori.plus): streaming, playlists, lyrics...
 scripts/
   fetch-tools.sh         pinned apktool / baksmali, checksummed
-  pull-device-files.sh   copy the stock app + framework from the old phone into input/
-  prepare.sh             decode + deodex into work/app
-  build.sh               shim + patches + apktool build + sign
-  check.sh               checks that need no Samsung files (CI)
-  patch/                 the patches (all idempotent, run by build.sh)
-    rewrite_smali.py       framework API -> shim redirections
-    patch_project.py       manifest, apktool.yml, provider authorities
-    screen_sizes.py        full-player sizes per screen size
-    landscape_player.py    two-pane landscape full player
-    fixes.py               targeted smali fixes
+  build.sh               shim + java/ + app/ -> apktool build + sign
+  check.sh               quick checks (CI): compile the shim, syntax-check scripts
   dev/                   device testing helpers (adb)
-shim/src/                Java compatibility layer, compiled into the app
 docs/
 ```
 
-Git ignores `input/`, `work/`, `build/`, `tools/` and `keys/`.
+Git ignores `build/`, `tools/` and `keys/`.
 
 ## Workflow
 
-`work/app` is generated: never edit it by hand. Every change belongs in `shim/` or
-`scripts/patch/`, so that `make prepare build` reproduces it from the original files.
+Edit `app/`, `shim/` and `java/` directly, then build and install:
 
 ```sh
 make debug && make install SERIAL=emulator-5554 && make run SERIAL=emulator-5554
@@ -35,25 +31,24 @@ make debug && make install SERIAL=emulator-5554 && make run SERIAL=emulator-5554
 
 - `make debug` makes the app debuggable, so you can inspect its database:
   `adb shell run-as com.sori.music sqlite3 databases/musicplus.db`
-- App log tags: `MusicUi`, `MusicProvider`, `MusicLyric`; shim log tag: `sori`.
+- App log tags: `MusicUi`, `MusicProvider`, `MusicLyric`; shim log tag: `sori`; sori-plus
+  log tag: `sori+`.
 - Crashes: `adb logcat -b crash`.
 
-### Adding a fix
+### Making a change
 
-- **A framework API that's missing or hidden:** add a mapping in `rewrite_smali.py` and a static
-  method in `S.java` named `<Owner>_<member>`.
-- **A behaviour change in the app's own code:** add an entry to `fixes.py`.
-  - `FIXES` holds `(file, old text, new text, reason)`. The old text must match exactly once,
-    or the build fails.
-  - `INSERTS` adds code at the start of a method.
-  - `SCOPED` replaces text only inside one method.
-  - Keep each patch small, and call into the shim for anything non-trivial.
-
-Before committing, check that a clean build reproduces your change:
-
-```sh
-make prepare build
-```
+- **A framework API that's missing or hidden:** add a static method to `S.java` named
+  `<Owner>_<member>` (instance methods take the receiver first), and point the call in
+  `app/smali` at it: `invoke-static {…}, Lcom/sori/shim/S;-><Owner>_<member>(…)…`.
+- **A behaviour change in the app's own code:** edit the smali in `app/smali`.
+  - Keep smali edits small, and call into the shim for anything non-trivial.
+  - Non-range `invoke` instructions only take registers up to `v15`: use `invoke-static/range`
+    when a method has more.
+  - `scripts/dev/check_members.py` lists references to APIs that aren't in the public SDK.
+- **A sori-plus feature:** put the logic in `java/` and call it from `app/smali` with
+  `invoke-static`, keeping the smali side to a hook of a few lines.
+- **Layouts, strings, sizes:** edit `app/res`. Overrides for phone sizes live in the
+  `-sw320dp-` qualified folders, which win over the originals.
 
 ## Testing
 

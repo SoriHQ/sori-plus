@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <ImageView android:layout_gravity="center" android:id="@id/media_info_plain_image" android:visibility="gone" android:layout_width="@dimen/media_info_default_album_size" android:layout_height="@dimen/media_info_default_album_size" android:layout_marginTop="26.0dip" style="@style/DefaultAlbumArt.Medium" />
+        <TextView android:textSize="18.0dip" android:textColor="@color/media_info_main_text" android:id="@id/media_info_plain_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="27.0dip" />
+    </LinearLayout>
+</ScrollView>

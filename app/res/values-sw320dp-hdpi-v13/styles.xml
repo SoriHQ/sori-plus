@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ListSubTitleLayout">
+        <item name="android:background">@color/background</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">39.0dip</item>
+    </style>
+    <style name="ListAlbumArt">
+        <item name="android:layout_width">@dimen/normal_list_albumart_size</item>
+        <item name="android:layout_height">@dimen/normal_list_albumart_size</item>
+        <item name="android:src">@drawable/default_music_list_m</item>
+        <item name="android:scaleType">fitXY</item>
+    </style>
+    <style name="ListSubTitle2Layout">
+        <item name="android:background">@color/background</item>
+        <item name="android:layout_width">fill_parent</item>
+        <item name="android:layout_height">35.0dip</item>
+    </style>
+</resources>

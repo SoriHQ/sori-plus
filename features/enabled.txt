@@ -1,4 +1,0 @@
-# Features built into the app, one folder name per line (order = apply order).
-# Comment a line out with # to turn a feature off.
-dark-theme
-streaming

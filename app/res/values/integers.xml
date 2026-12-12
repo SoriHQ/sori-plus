@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="music_square_column_num">5</integer>
+    <integer name="tab_text_shadow_y_offset">2</integer>
+    <integer name="artist_thumb_count">6</integer>
+</resources>

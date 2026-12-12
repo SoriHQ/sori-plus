@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/list_item_title_layout" android:background="@color/list_artist_track_subtitle_bg" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/normal_list_one_line_height">
+        <ViewStub android:id="@id/list_item_title_image_stub" android:layout="@layout/list_item_title_image" android:layout_width="@dimen/normal_list_albumart_size" android:layout_height="@dimen/normal_list_albumart_size" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/list_albumart_margin_right" />
+        <TextView android:textSize="21.0dip" android:textColor="@color/list_artist_track_subtitle_text" android:ellipsize="end" android:id="@id/list_item_title_text" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:singleLine="true" android:layout_toRightOf="@id/list_item_title_image" android:layout_centerVertical="true" android:paddingEnd="@dimen/list_item_padding_side" />
+        <View android:layout_alignParentBottom="true" style="@style/Divider" />
+    </RelativeLayout>
+</merge>

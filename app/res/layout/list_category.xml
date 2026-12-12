@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/list_category_layout" style="@style/ListSubTitleLayout"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/list_category_text" android:layout_toLeftOf="@id/list_category_text2" style="@style/ListSubTitle.Left" />
+    <TextView android:id="@id/list_category_text2" android:paddingEnd="@dimen/list_category_text2_margin_right" style="@style/ListSubTitle.Right" />
+    <View style="@style/Divider.SubTitle" />
+</RelativeLayout>

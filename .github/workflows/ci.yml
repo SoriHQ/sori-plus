@@ -9,8 +9,7 @@ permissions:
 
 jobs:
   check:
-    # Builds what it can without Samsung's files: the shim against the Android SDK, plus
-    # syntax checks of the patch and helper scripts. The APK itself can only be built locally.
+    # Compiles the shim and java/ against the Android SDK and syntax-checks the helper scripts.
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

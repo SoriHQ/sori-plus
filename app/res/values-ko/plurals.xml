@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="drm_can_use_n_times">
+        <item quantity="other">%1$s 파일을 %2$d회 사용할 수 있습니다.</item>
+        <item quantity="one">%s 파일을 1회 사용할 수 있습니다.</item>
+    </plurals>
+    <plurals name="n_tracks_deleted_msg">
+        <item quantity="other">트랙 %d개를 삭제합니다.</item>
+        <item quantity="one">트랙 1개를 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_playlists_deleted_msg">
+        <item quantity="other">재생 목록 %d개를 삭제합니다.</item>
+        <item quantity="one">재생 목록 1개를 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_albums_deleted_msg">
+        <item quantity="other">앨범 %d개를 삭제합니다.</item>
+        <item quantity="one">앨범 1개를 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_artists_deleted_msg">
+        <item quantity="other">선택한 아티스트의 곡을 모두 삭제합니다.</item>
+        <item quantity="one">선택한 아티스트의 곡을 모두 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_folders_deleted_msg">
+        <item quantity="other">선택한 폴더를 삭제합니다.</item>
+        <item quantity="one">선택한 폴더를 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_genres_deleted_msg">
+        <item quantity="other">선택한 장르의 곡을 모두 삭제합니다.</item>
+        <item quantity="one">선택한 장르의 곡을 모두 삭제합니다.</item>
+    </plurals>
+    <plurals name="n_composers_deleted_msg">
+        <item quantity="other">선택한 작곡가의 곡을 모두 삭제합니다.</item>
+        <item quantity="one">선택한 작곡가의 곡을 모두 삭제합니다.</item>
+    </plurals>
+    <plurals name="NNNtrack">
+        <item quantity="other">곡 %d개</item>
+        <item quantity="one">곡 %d개</item>
+    </plurals>
+    <plurals name="NNNplaylist">
+        <item quantity="other">재생 목록 %d개</item>
+        <item quantity="one">재생 목록 1개</item>
+    </plurals>
+    <plurals name="NNNalbum">
+        <item quantity="other">앨범 %d개</item>
+        <item quantity="one">앨범 1개</item>
+    </plurals>
+    <plurals name="NNNartist">
+        <item quantity="other">아티스트 %d명</item>
+        <item quantity="one">아티스트 1명</item>
+    </plurals>
+    <plurals name="NNNgenre">
+        <item quantity="other">장르 %d개</item>
+        <item quantity="one">장르 1개</item>
+    </plurals>
+    <plurals name="NNNfolder">
+        <item quantity="other">폴더 %d개</item>
+        <item quantity="one">폴더 1개</item>
+    </plurals>
+    <plurals name="NNNcomposer">
+        <item quantity="other">작곡가 %d명</item>
+        <item quantity="one">작곡가 1명</item>
+    </plurals>
+    <plurals name="NNNyear">
+        <item quantity="other">%d년</item>
+        <item quantity="one">1년</item>
+    </plurals>
+    <plurals name="NNNtrackstoplaylist">
+        <item quantity="other">재생 목록에 곡 %d개를 추가하였습니다.</item>
+        <item quantity="one">재생 목록에 곡 1개를 추가하였습니다.</item>
+    </plurals>
+    <plurals name="NNNtracksdeleted">
+        <item quantity="other">트랙 %d개를 삭제하였습니다.</item>
+        <item quantity="one">트랙 1개를 삭제하였습니다.</item>
+    </plurals>
+    <plurals name="NNNitemssdeleted">
+        <item quantity="other">항목 %d개를 삭제하였습니다.</item>
+        <item quantity="one">항목 1개를 삭제하였습니다.</item>
+    </plurals>
+    <plurals name="NNNtracksremoved">
+        <item quantity="other">곡 %d개를 제거하였습니다.</item>
+        <item quantity="one">곡 1개를 제거하였습니다.</item>
+    </plurals>
+    <plurals name="NNNtrackstonowplaying">
+        <item quantity="other">곡 %d개를 현재 재생 목록에 추가하였습니다.</item>
+        <item quantity="one">곡 1개를 현재 재생 목록에 추가하였습니다.</item>
+    </plurals>
+    <plurals name="NNNtrackstofavorite">
+        <item quantity="other">곡 %d개를 [즐겨찾기]에 추가하였습니다.</item>
+        <item quantity="one">곡 1개를 [즐겨찾기]에 추가하였습니다.</item>
+    </plurals>
+    <plurals name="NNNsometrackstofavorite">
+        <item quantity="other">곡 %d개를 [즐겨찾기]에 추가하였습니다. [즐겨찾기]에 이미 있는 곡은 추가하지 않았습니다.</item>
+        <item quantity="one">곡 1개를 [즐겨찾기]에 추가하였습니다. [즐겨찾기]에 이미 있는 곡은 추가하지 않았습니다.</item>
+    </plurals>
+    <plurals name="NNNtracksfromfavorite">
+        <item quantity="other">[즐겨찾기]에서 곡 %d개를 제거하였습니다.</item>
+        <item quantity="one">곡 1개를 [즐겨찾기]에서 제거하였습니다.</item>
+    </plurals>
+</resources>

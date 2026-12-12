@@ -1,0 +1,1425 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android SignApk)
+SHA1-Digest-Manifest: Y9owuPuEMw3y+yY8Ou71WcWjD00=
+
+Name: res/layout/widget_layout.xml
+SHA1-Digest: JuDtmoLkAyskuDTyQYC6hxN/eFY=
+
+Name: res/drawable-hdpi/quick_panel_music_rew_focus.png
+SHA1-Digest: HFR2h0p40bmg1G6OfUklipYEEoQ=
+
+Name: res/drawable/widget_control_repeat_off_btn.xml
+SHA1-Digest: BF0obailU7VJL2p8iZCw77jTpRU=
+
+Name: res/drawable-hdpi/tw_tab_selected_focused_pressed_holo.9.png
+SHA1-Digest: TwJNHYnf04r5HyA47f46m8q18aw=
+
+Name: res/layout/list_content_albums_track.xml
+SHA1-Digest: EKVk6goq1xYqJnN9p2vpk4r8Hfs=
+
+Name: res/anim/player_fling_from_left.xml
+SHA1-Digest: bPo1d3wY2KRExM7IZ+UxlysLh9s=
+
+Name: res/drawable-hdpi/music_volume_controller_launch.png
+SHA1-Digest: vyZwMYGZ6QJnk2jRXshxBw4VxJs=
+
+Name: res/layout/music_player_title.xml
+SHA1-Digest: AZryhRFL3D+EUqjD85SGXpFEoFA=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_on_shuffle_focus.png
+SHA1-Digest: LEdjEVul/JB+gWnoq0tG4hPalmE=
+
+Name: res/drawable/widget_control_repeat_all_btn.xml
+SHA1-Digest: dpyi+04Nc9eoI48+rVEkNQAfUD8=
+
+Name: res/drawable-hdpi/music_play_menu_addplaylist_press.png
+SHA1-Digest: 7/kmEbqar2Jr58jbGs5QW4FU+Wg=
+
+Name: res/drawable/music_play_menu_shuffle_on_btn.xml
+SHA1-Digest: Xf2t6fSGXMLfeQr4IX68kFS6DlQ=
+
+Name: res/layout/music_player_title_top.xml
+SHA1-Digest: 1xOfnlTL3fV5bJ6QaEhHTgZXFFA=
+
+Name: res/drawable-hdpi/stat_pause.png
+SHA1-Digest: wsRgx2eoMmmJ7mlkDr0vHS7coaA=
+
+Name: res/layout-land/music_player_control_button.xml
+SHA1-Digest: cmWTw1nPnQb9ZarX9FQCoMIdyuE=
+
+Name: res/drawable-hdpi/widget_music_btn_pause_press.png
+SHA1-Digest: kE/JY7jtv1dhCd5JaztKUNpmA/o=
+
+Name: res/drawable-hdpi/music_fullplayer_popup_progress_primary.9.png
+SHA1-Digest: aL9sXfWIgvNL3UesgDj5fHSa/7g=
+
+Name: res/drawable-hdpi/music_play_control_sa_press.png
+SHA1-Digest: m8fm7oz8MI9ydPYapxtMYXjrNVA=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_1_press.png
+SHA1-Digest: 0ter7gUCF77YnQbsyVZ6HvGsyfs=
+
+Name: res/drawable-hdpi/music_volume_controller_launch_press.png
+SHA1-Digest: L1g7CUPQcNKpJ0dkhA8pgyCfdyA=
+
+Name: res/layout/list_item_albumart_text_two_line.xml
+SHA1-Digest: /jrn9yCUyTjry3Ify8VglErcl6c=
+
+Name: res/drawable-hdpi/music_player_thumbnail_focus.png
+SHA1-Digest: VnN4F9XzAtmzap2Fzrkn+xe84zo=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_more.png
+SHA1-Digest: ej1y1OkYtmQFR30B1W2xsAIQpbA=
+
+Name: res/drawable-hdpi/music_play_menu_favorite_on_focus.png
+SHA1-Digest: dfn+2YJkYHSp9vv0yLciIUp9K8w=
+
+Name: res/drawable-hdpi/music_play_menu_rep_off_press.png
+SHA1-Digest: +j9VcY4YGUegvVxQKqmElmSj7zw=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_addtoplaylist_normal.png
+SHA1-Digest: B6ozil8KOXaoZ6sC2ubbhsFycPY=
+
+Name: res/drawable/music_play_control_addtolist_btn.xml
+SHA1-Digest: SmJkNI/gqi+jttakHl0cPy6hPxY=
+
+Name: res/drawable-hdpi/music_play_menu_addplaylist_focus.png
+SHA1-Digest: EP1rEA47aJWvOeeWns3eY7lzxEs=
+
+Name: res/layout/media_info_list_text_item2.xml
+SHA1-Digest: 1sKuNSZq3gzo73o5geK5KHSZmlM=
+
+Name: res/layout/notification_music_control.xml
+SHA1-Digest: vDoI+Ouz8eoS8EKE/eXjuC2vSXI=
+
+Name: res/drawable-sw320dp-hdpi/music_miniplayer_controller_bg.9.png
+SHA1-Digest: gWuuwj7JvJL5wHQLSrFNpzOQc8Y=
+
+Name: res/drawable-hdpi/tw_no_item_bg_holo.png
+SHA1-Digest: mkfVlXfzmnPWuVot+09bncnZ+UE=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_1_press.png
+SHA1-Digest: p/8I/xdNwf/w0fHCvj4OWEy6ijM=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_1_focus.png
+SHA1-Digest: jmqG3fwrPiIH0jwqI/tIJuLNMSI=
+
+Name: res/drawable/music_play_control_next_btn.xml
+SHA1-Digest: y0DZggT/VTOtWzgJ91jXmRug/pM=
+
+Name: res/raw/fog_texture_model_vertex_shader
+SHA1-Digest: ZEkcPCqxRksUcosUyv6Y7wsiQRs=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_pause_press.png
+SHA1-Digest: 7FVv+mgYGs2y5jZsfvOehtZsziQ=
+
+Name: res/drawable-hdpi/tw_action_bar_tab_selected_bg_holo.9.png
+SHA1-Digest: zj85eBb0KAUoHY1EnqbLLT09UWY=
+
+Name: res/drawable-hdpi/quick_panel_icon_call_thumbnail_focus.9.png
+SHA1-Digest: 8W9l4jSKGRE2uXhUYr0l/nbLuGw=
+
+Name: res/color/actionbar_dropdown_text_color_selector.xml
+SHA1-Digest: bcCRO8Q2pCNPXu5WZQFaCBiRmtI=
+
+Name: res/menu/header_common_option_menu.xml
+SHA1-Digest: JLEkF7dznKBCQtK+abANizGWElg=
+
+Name: res/drawable-nodpi/tw_thumbnail_focused.9.png
+SHA1-Digest: viHacUbCXf594kKgUfByrJfD1cE=
+
+Name: res/drawable-hdpi/music_play_control_pause_focus.png
+SHA1-Digest: DtdfGAMyZJKdUv5dEc/CAx/OiGI=
+
+Name: res/drawable-hdpi/tw_spinner_ab_focused_holo_am.9.png
+SHA1-Digest: hA17eQgSrLmrtF6UKV4+7JzG9tg=
+
+Name: res/drawable/music_play_volume_btn.xml
+SHA1-Digest: /V8caOV3HFsaJtv6cWhWFq41q9w=
+
+Name: res/drawable-hdpi/music_play_control_ff.png
+SHA1-Digest: xEkpKup1MWT1tgpmgZFmrdrMx+I=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_play_press.png
+SHA1-Digest: kmnhOuIgfN/STf1Zs96feL9e3d0=
+
+Name: res/drawable-hdpi/music_play_menu_favorite_on.png
+SHA1-Digest: YO88n/ZlGooirBmrVHpNI9l3e4o=
+
+Name: res/drawable/music_player_seekbar.xml
+SHA1-Digest: fMad4XHefvQ12S/CtMw2pdBVwMc=
+
+Name: res/drawable-hdpi/quick_panel_music_close_focus.png
+SHA1-Digest: K7TGzH3fvcKpHNjeNRStZgUZiPQ=
+
+Name: res/drawable-hdpi/tw_action_bar_sub_tab_bg_holo_dim.9.png
+SHA1-Digest: skgnqGG/K0hPaPxbqgjp8henLlE=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_press.png
+SHA1-Digest: 3NBt0MfV/ACpSL2s98bcrj0qEDw=
+
+Name: res/layout/dialog.xml
+SHA1-Digest: PR5hHv2bK/lCgcnFsmE3SJJQLzY=
+
+Name: res/menu/list_playlist_option_menu.xml
+SHA1-Digest: LnL8MulLeGNIYtZPIPRREI1Ajbg=
+
+Name: res/drawable-hdpi/tw_list_icon_reorder_holo.png
+SHA1-Digest: 607KrjA1kuNM+BB3l5DfyD5XhXg=
+
+Name: res/color/setting_pref_title_color.xml
+SHA1-Digest: xSbxvu90T16hAYkLuJLiHJtlitE=
+
+Name: res/drawable-hdpi/music_play_menu_rep_all_focus.png
+SHA1-Digest: xcW5g/pp/k58EQOPQTQsBKHg2Cw=
+
+Name: res/drawable-nodpi/tw_preference_contents_list_left_split_defaul
+ t_press_dark.9.png
+SHA1-Digest: AOQbTgDEde94SqJJ1MLbRwK1Ckc=
+
+Name: res/drawable-hdpi/music_play_menu_rep_off_focus.png
+SHA1-Digest: ifvku/2n6ARbsTa7NzxOACdw8zk=
+
+Name: res/drawable-hdpi/quick_panel_music_ff_press.png
+SHA1-Digest: RCmNLeokVnQMXejQi8/424p75+U=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_off_shuffle_focus.png
+SHA1-Digest: oiz9t2AiG1HeEpODVTGIANIZs6s=
+
+Name: res/drawable-hdpi/music_list_nowplaying_03.png
+SHA1-Digest: 3MLVYU9krW74f/HB+Sou08xTovM=
+
+Name: res/drawable/volume_popup_progress.xml
+SHA1-Digest: 8v5aQPN5Y8QsNxUjQ9xDze1xP0M=
+
+Name: res/drawable-hdpi/music_play_menu_off_shuffle.png
+SHA1-Digest: QhOPRKX5Cqpc6evPh6jZF2lVlwU=
+
+Name: res/drawable-hdpi/music_play_control_ff_press.png
+SHA1-Digest: Vw4EA5AWhk4OM6oif04A26BAuXw=
+
+Name: res/drawable-hdpi/widget_music_btn_pause_normal.png
+SHA1-Digest: kWHDUQwIXinxzjqSLRR/mgvFIv8=
+
+Name: res/layout/full_player_progress_scrubbing_popup_common.xml
+SHA1-Digest: opdZefXw4bWa/m5JS4T8ShQcIEs=
+
+Name: res/layout/custom_cancel_done.xml
+SHA1-Digest: 6jdKXtpDd/4kHqJ6BqbVRRvpIEo=
+
+Name: res/layout/full_player_uhq_tag_stub_phone.xml
+SHA1-Digest: 2QzTw0yXeoHgpOmE6gJ+RhaWdSI=
+
+Name: res/layout/media_info_default_text_item.xml
+SHA1-Digest: nQL7L12ysI6b1DadaNt34DUQ/YE=
+
+Name: res/drawable-hdpi/music_play_menu_favorite_press.png
+SHA1-Digest: WOwyBplgsTizhkg5sU3SUdGubrc=
+
+Name: res/color/list_shuffle_item_text_color.xml
+SHA1-Digest: 15Ex6qbgWKq/O47Gxd0p3+rX76g=
+
+Name: res/layout/full_player_lyric_panel_common.xml
+SHA1-Digest: VhS8C5mbh6B5FqXHPyy2nNs/v9Y=
+
+Name: res/drawable-hdpi/quick_panel_icon_mini_music.png
+SHA1-Digest: p4XPoIGsD4ml2/mFv912sQJCVME=
+
+Name: res/layout/list_item_variable_text.xml
+SHA1-Digest: mDSXimTgOJh5QP86SY7B/mKrGc0=
+
+Name: res/layout/list_item_title_albumart_two_line.xml
+SHA1-Digest: 6ai+L3Jl4ICcZxTrIajQjmxcJT8=
+
+Name: res/menu/media_info_option_menu.xml
+SHA1-Digest: huOJPNrqm9YocWwI5se8tpzrFPk=
+
+Name: res/drawable-hdpi/music_list_nowplaying_01.png
+SHA1-Digest: Yagw9q2knsaTP6xaxO8Be6J0L0s=
+
+Name: res/drawable-hdpi/tw_tab_selected_pressed_holo.9.png
+SHA1-Digest: Dl4VxoqPPMcVBAmW90WZcsCa3Wc=
+
+Name: res/layout/device_no_item.xml
+SHA1-Digest: O6yXIkn7Z+juAO42+S8hYcT+7fY=
+
+Name: res/drawable-hdpi/music_detail_arrow_right_dim.png
+SHA1-Digest: 7iUH3iPaIbBRK+RmlkAaL8hE4Jw=
+
+Name: res/menu/list_common_context_menu.xml
+SHA1-Digest: sNzh3TdDw06/tgjsd9gUbpO2kRA=
+
+Name: res/layout-land/list_content_albums_track.xml
+SHA1-Digest: Q1u8KCGuL/YwJ2CHYtE2EhnDf/s=
+
+Name: res/layout/list_item_checkbox_stub.xml
+SHA1-Digest: 5nTRETf9e589UEuwNnIYY1Oy0f4=
+
+Name: res/drawable-hdpi/music_miniplayer_progressive_ing.png
+SHA1-Digest: CxvvNJR1xayw0hnwd8lpXcfVWBE=
+
+Name: res/drawable/mini_player_tw_progressive_point.xml
+SHA1-Digest: nX7Fg8t4mxIcMszSQnsdqo1Lcs8=
+
+Name: res/drawable/quickpanel_btn_bg.xml
+SHA1-Digest: 6Oer0gZ9mRsXoDbHIpGuKr/IMFg=
+
+Name: res/drawable-hdpi/widget_music_btn_prev_press.png
+SHA1-Digest: HFSJFqXw6m3Mom4DTDm1IcXhGCY=
+
+Name: res/layout/list_header_button.xml
+SHA1-Digest: IZJHmnq82YVJ3bunJYjLJ4pVZ4I=
+
+Name: res/menu/playlist_options.xml
+SHA1-Digest: hMt9liUHtIc0x4E5/4LE9dLuBSA=
+
+Name: res/layout/media_info_list_text_item1.xml
+SHA1-Digest: 6cIt0jr4aVdRKf7nNsM5tDRiJxg=
+
+Name: res/layout/media_info_body_layout.xml
+SHA1-Digest: 23t2Z7m5HclObQ9dY5xR06869rw=
+
+Name: res/anim/player_slide_up_in.xml
+SHA1-Digest: CXmiQRSy84nLzZ15Vdpsq9u8INU=
+
+Name: res/drawable-hdpi/music_library_icon_folder.png
+SHA1-Digest: +Yn7xzA1pTxted2W6BTmXZBfC6k=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_1.png
+SHA1-Digest: N1K7Q4fMzU41YL2U6g60J9sV9tA=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_ff.png
+SHA1-Digest: pkiial25EvlGenDFBb5iTcVjg7Q=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_off_focus.png
+SHA1-Digest: auEnY2NQ0cG2Ehm0x8RMvgpgF2c=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_delete_normal.png
+SHA1-Digest: LnA4h7kR5C/0Uo3gudvqC5xuqKg=
+
+Name: res/layout/list_item_header_albumart.xml
+SHA1-Digest: vGRK0FfprebqIUBszRZGDSXC8To=
+
+Name: res/drawable-hdpi/music_miniplayer_progressive_focus.png
+SHA1-Digest: 6w+wT35DL9CNq37v1/pT9ZhuPl4=
+
+Name: res/drawable/music_play_control_play_btn.xml
+SHA1-Digest: S9Agi1GtrHrcwRudKbrf+TeAcB0=
+
+Name: res/drawable-hdpi/music_library_tracks_now_playing_03.png
+SHA1-Digest: Ob2ce1eb0QNsvCK/yZimXXWYbT4=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_play_press.png
+SHA1-Digest: /S6zx57UGT9ELNy9isemAXKNV/Y=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_off_press.png
+SHA1-Digest: VHSw0EjVo1ZYRKRG9WnnU3F7pXg=
+
+Name: res/layout/media_info_default_layout.xml
+SHA1-Digest: lOpCGAjor0XjF4oYylKSHniWYWI=
+
+Name: res/drawable-hdpi/music_miniplayer_controller_bg.9.png
+SHA1-Digest: lzJieC1ToJqnHiPMFPMipT5WBcw=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_off_normal.png
+SHA1-Digest: hu6y10yDK7ScOiwK8MNMRb9l+mU=
+
+Name: res/layout/list_content_common.xml
+SHA1-Digest: /2Gxd+z/OfeL6CeAuNiJE70fjAg=
+
+Name: res/drawable/widget_control_next_btn.xml
+SHA1-Digest: DtnO0ybbl+SQfatTqXeA0eyxS0M=
+
+Name: res/layout/search_view_action_bar.xml
+SHA1-Digest: egb1asP5PpfXjmMB3B0k+Zyo9QI=
+
+Name: res/layout/list_item_now_playing.xml
+SHA1-Digest: t4FL64G8KxcdS23VQYhTQkR8lHA=
+
+Name: res/layout/list_item_text_one_line.xml
+SHA1-Digest: 7zBtT93ibt40/5JVMG1Fw91mmZQ=
+
+Name: res/drawable-sw320dp-hdpi/tw_scrubber_control_holo.png
+SHA1-Digest: EVUAxANLFm/Q4VUQJm6b7AT23Xk=
+
+Name: res/raw/gradient_fragment_shader
+SHA1-Digest: 5zxK2xlJoGA6nDt7+ILYaVyDqO4=
+
+Name: res/drawable-hdpi/music_volume_controller_mute_press.png
+SHA1-Digest: UA08ReUi427f0BDIPkkxJmVSv/s=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_rew_focus.png
+SHA1-Digest: Q1qyNDGafqIEjoxut6uzR5ikFws=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_off_press.png
+SHA1-Digest: WrWme+Z7ubbvkBXjgf7t9kwK1gw=
+
+Name: res/drawable-nodpi/tw_preference_contents_list_left_split_defaul
+ t_dark.9.png
+SHA1-Digest: Xt7wkUIzN4HIWtNJdfZtWZ6xbRg=
+
+Name: res/drawable-hdpi/music_play_menu_on_shuffle.png
+SHA1-Digest: BUFq3+aKTzUh2RrStlHkfVAcBog=
+
+Name: res/anim/dialog_fade_out.xml
+SHA1-Digest: vJEp98tML+1ZtEN6DWESjwSHKQo=
+
+Name: res/anim/list_nowplaying_ani.xml
+SHA1-Digest: gMfTXaB8VNyMNY0bcellO8xljXA=
+
+Name: res/layout/list_item_devices.xml
+SHA1-Digest: apdTiZ3H7gkIs6NsNCno2IjjBZg=
+
+Name: res/drawable-hdpi/tw_list_divider_holo.9.png
+SHA1-Digest: kbiz9XyWf7oFgb34kBzKyd8Qwr4=
+
+Name: res/drawable-hdpi/music_easymode_progress_primary.9.png
+SHA1-Digest: yM+FyvdjdWGDfi9FNQqRNB/gx7Y=
+
+Name: res/layout/list_category.xml
+SHA1-Digest: yP8hUS7KWVqSDL8DL9PLvtRAmyA=
+
+Name: res/layout/list_edit_dialog.xml
+SHA1-Digest: FO42skt8tMStOkkKBlSo9+QbBpk=
+
+Name: res/drawable-hdpi/music_list_bg_pressed.9.png
+SHA1-Digest: rSTKFvELCSv7NACrD36MwWeKh2c=
+
+Name: res/drawable-hdpi/music_library_default_medium.png
+SHA1-Digest: YYtXCQ4kn6b+fLPSUcbe7HWHTe0=
+
+Name: res/drawable-hdpi/stat_play.png
+SHA1-Digest: eyEl80J/3Aa6nxERj1LXpcD/kjY=
+
+Name: res/layout/music_main_pager_fragment.xml
+SHA1-Digest: POmGz78fmiNzttepNao5zitUSxI=
+
+Name: res/drawable-hdpi/quick_panel_music_ff.png
+SHA1-Digest: WTkJyUe2IotQ3B4fusFyo+aZrYE=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_add_normal.png
+SHA1-Digest: mtocCJID2dM3Cojhwjn0OSVug48=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_play_focus.png
+SHA1-Digest: pprs0KXV8jXz1tbsn8TIqQCc/RI=
+
+Name: res/drawable-hdpi/music_fullplayer_popup_scrubber_focus.png
+SHA1-Digest: HnWd+0S4EeaFGDBr8zdzQbQd6nI=
+
+Name: res/layout/mini_player.xml
+SHA1-Digest: HmLfnV+3MYcBXuYxVbe/cOUGS/w=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_1_focus.png
+SHA1-Digest: 8n5HVEYkVy1s3txwq+E/O+Da0Hc=
+
+Name: res/drawable-hdpi/quick_panel_music_close_press.png
+SHA1-Digest: /PnzVtQzjZjYeFX8AZQ9kPHHSuI=
+
+Name: res/drawable/widget_control_shuffle_on_btn.xml
+SHA1-Digest: tknnmb/Xy+xyXKfRXAD1cm7jiJw=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_pause_focus.png
+SHA1-Digest: nGlzV5HdnBrSmZxOLGrGoyTvtyY=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_more_press.png
+SHA1-Digest: 5Ab/9Qih0bLL96OjduhG7NGJKLE=
+
+Name: res/layout-land/music_player.xml
+SHA1-Digest: 7YOafj842rHpst6YlkpSHA706mc=
+
+Name: res/drawable-hdpi/music_fullplayer_album_art_bg.png
+SHA1-Digest: yL3lTuPxAWZsL3IFj7IUeAHdLRM=
+
+Name: res/drawable-hdpi/music_play_menu_more.png
+SHA1-Digest: CYhSj7UspE/pt2UuB2F3Xowm2Wk=
+
+Name: res/layout/list_item_title_one_line.xml
+SHA1-Digest: D6aDmUHpgu6m+IfC9mn0IV6M6sc=
+
+Name: res/drawable-hdpi/widget_music_btn_play_focus.png
+SHA1-Digest: 0fezmTs66EQeeOmOubYoGDO92Fw=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_more_focus.png
+SHA1-Digest: ldWinwtLClO/xW1VpP34siu3tsk=
+
+Name: res/drawable-hdpi/quick_panel_music_pause.png
+SHA1-Digest: P42SuDpbeuq+ArRjM8lHGNLJaCo=
+
+Name: res/layout/music_player_recommended_music_text.xml
+SHA1-Digest: rAOGajSUt76Vqb9CwMGiZT5NLFw=
+
+Name: res/xml/player_settings.xml
+SHA1-Digest: 5QdfxjLGkCqNIauhwgVKMEb2Ei0=
+
+Name: res/drawable/music_play_control_menu_btn.xml
+SHA1-Digest: HnnQnZ9L0LAPKIYxlImEFWT1ha4=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_close_press.png
+SHA1-Digest: N/jfVYhlBx1UM9CinFp/DdKhKWA=
+
+Name: res/layout/music_selector_list_tab_activity.xml
+SHA1-Digest: GYNgEOvH3ZItVsUc85dQbNnUKGU=
+
+Name: res/layout/full_player_nowplaying_list_phone.xml
+SHA1-Digest: 2CxvEe5n1axcduMk9+eZL0SbcoI=
+
+Name: res/layout/track_activity.xml
+SHA1-Digest: /2r4jJQQ5qH6VKQIh99XceAj2KY=
+
+Name: res/drawable-hdpi/music_play_control_play_press.png
+SHA1-Digest: /L7lT35vn1jk0bh5WnrtwNzc2NQ=
+
+Name: res/layout/media_info_edit_text_item.xml
+SHA1-Digest: YyuEBSL8V+DACqZ09Wq4xzECp/A=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_pause.png
+SHA1-Digest: vBcOP9tW2Nb3iYQosRtoKec6OPM=
+
+Name: res/menu/list_playlist_context_menu.xml
+SHA1-Digest: qTYRnKnSt0HdWMBAdD8vjNkj26E=
+
+Name: res/layout/music_player_option_view.xml
+SHA1-Digest: ePaBstHakZ8N9SPuSy/mhFNsdT8=
+
+Name: res/drawable-hdpi/tw_list_section_divider_pressed_holo.9.png
+SHA1-Digest: 8hHCJwgwE1aQYfV1LCUpPGygfww=
+
+Name: res/layout/music_player_progress_seekbar.xml
+SHA1-Digest: ukgOLBUxlNYXhHQKsAx8zPzFsMg=
+
+Name: AndroidManifest.xml
+SHA1-Digest: LibCWoT8pXWE3kgRZW8QRYuaHjQ=
+
+Name: res/drawable-hdpi/tw_ab_transparent_holo.9.png
+SHA1-Digest: +PsnpdHoOyw2xUZaFFQsI5Y2AB4=
+
+Name: res/layout/list_header_shuffle.xml
+SHA1-Digest: s15JYu2TUA4B9U2594V+zCE76Ag=
+
+Name: res/drawable-hdpi/music_library_add_playlist_create.png
+SHA1-Digest: oBHDemEfcIEGLA2V4WApnirKzyA=
+
+Name: res/layout/resolver_list_item.xml
+SHA1-Digest: zNsWwbLuVm1j+jexWchcAVbL6ho=
+
+Name: res/layout/resolver_grid.xml
+SHA1-Digest: GgUpXShVLMjlKOAbt8A6Pptct1Y=
+
+Name: res/drawable-hdpi/music_play_menu_list.png
+SHA1-Digest: BxM+2wfSsHohyUFRarjir6Dr1oQ=
+
+Name: res/layout/list_cover_view_text.xml
+SHA1-Digest: wZU8w+nj7uoLkmUUL2F00MLJuN0=
+
+Name: res/drawable/actionbar_dropdown_selector.xml
+SHA1-Digest: hP8jHY5A3nt9x/P0gwlzO5TK9SM=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_stop.png
+SHA1-Digest: AMpjvr5wATWP0OVO4G8Z+6sON/A=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_all.png
+SHA1-Digest: 06E5IW6qOIsPYwtwyhYNiR1Ug6Y=
+
+Name: res/drawable-hdpi/music_easymode_progress_secondary.9.png
+SHA1-Digest: k4KZ0BKfySb6xCr2nXQjLiAilsU=
+
+Name: res/drawable-hdpi/music_play_menu_list_press.png
+SHA1-Digest: nBfF9rJxrxX4LAROXOJIk7c2jfg=
+
+Name: res/drawable-hdpi/tw_spinner_ab_disabled_holo_am.9.png
+SHA1-Digest: QUVb0qNPPvZtcLO9AWSC1Bj50Dk=
+
+Name: res/drawable-hdpi/playlist_icon_create.png
+SHA1-Digest: 0sgjj6ppmyT3ilVj/aiSx9i7AoY=
+
+Name: res/drawable-hdpi/tw_list_section_divider_holo.9.png
+SHA1-Digest: RxqkBVHdDBT40Cv6jnqdqqBQeAY=
+
+Name: res/layout/user_eq_control_bar.xml
+SHA1-Digest: ynWcn/sbMv9OUz6ESm3Dd2wxNtM=
+
+Name: res/anim/now_playing_list_down_out.xml
+SHA1-Digest: In96/dasWv6Iks6x2vbZasmY3F4=
+
+Name: res/drawable-hdpi/music_easymode_progressive_press.png
+SHA1-Digest: ML7wUQ2gcAp1+X+62J+BDtC0/PY=
+
+Name: res/layout/media_info_main_pager.xml
+SHA1-Digest: oQ0QPFPcYSAxwaIvhvOIcNzQ7sI=
+
+Name: res/drawable-hdpi/music_play_control_sa.png
+SHA1-Digest: o4FAoCWAFTMK8BJhrUxQPCE/u5A=
+
+Name: res/layout/list_content_header_view.xml
+SHA1-Digest: LMHlVBQazNUfZfI3LdIip53M+1g=
+
+Name: res/drawable-hdpi/music_library_tracks_now_playing_01.png
+SHA1-Digest: 8OKIKhPFEbXYE7sUgWuLdTBRplE=
+
+Name: res/drawable-hdpi/music_play_menu_more_press.png
+SHA1-Digest: ffpz/vE2Q41DVMSnIfYOGCKGTyc=
+
+Name: res/layout/music_main_activity.xml
+SHA1-Digest: Kg4w8Urv3Aj6Nd4TkK+SYQWoAmQ=
+
+Name: res/layout/list_content.xml
+SHA1-Digest: pNkXIrkq3qXRcwf8gWHTfW028KE=
+
+Name: res/drawable-hdpi/quick_panel_music_play_press.png
+SHA1-Digest: +T6RSybYciuBcI8HEr6y5Hva5/E=
+
+Name: res/drawable-hdpi/music_easymode_progressive_focus.png
+SHA1-Digest: k/Qq8QE1KAyqCl/xKIp1yDIR5go=
+
+Name: res/drawable/music_play_control_prev_btn.xml
+SHA1-Digest: Q+VpTdBrwBwA8NEBprazMZIs440=
+
+Name: res/raw/gradient_vertex_shader
+SHA1-Digest: GsHVHKdK7xTUnFatVYrn27V+vas=
+
+Name: res/layout/user_ext_level.xml
+SHA1-Digest: T+EhlaogxFRP5EqhzFB8tJHjp/c=
+
+Name: res/drawable/widget_control_shuffle_off_btn.xml
+SHA1-Digest: NTEs5UXI92wbjcYNeNWiZ62vYlw=
+
+Name: res/menu/music_player_option_menu.xml
+SHA1-Digest: oW96fn3esMB+dyKfdDPCYsIKLEA=
+
+Name: res/drawable-hdpi/tw_select_all_bg_holo.9.png
+SHA1-Digest: QUIbGJiy7k2Sv+11TR/KfnI1KcY=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_launch_press.p
+ ng
+SHA1-Digest: fUT0AAt5PeaOGvB3c0p4EW8UpEQ=
+
+Name: res/layout-land/widget_layout.xml
+SHA1-Digest: yGrBQuS8jnfXh1Y1JwDjsJlf9Es=
+
+Name: res/drawable-sw320dp-hdpi/music_library_add_playlist.png
+SHA1-Digest: CMCdKoJ0iGkUZ2UpOUbwBxTI5AU=
+
+Name: res/layout/music_player_side_cast_view.xml
+SHA1-Digest: ZgieSBT3xct3WzTAr62VEXRoB2Y=
+
+Name: res/drawable-hdpi/music_library_tracks_playing_uhq.png
+SHA1-Digest: 1zEnhMDc4IZ6yAKZ+Kz+neR3HiY=
+
+Name: res/drawable-hdpi/quick_panel_music_pause_focus.png
+SHA1-Digest: Dag49hbl4UPpUvL7CtqYvDpo5T8=
+
+Name: res/drawable-hdpi/music_play_menu_rep_off.png
+SHA1-Digest: 5g9eAGuBHJkDVkHzy4IgknHwAM4=
+
+Name: res/drawable-hdpi/widget_music_btn_prev_normal.png
+SHA1-Digest: lEiD85Vz9NZtm0EWAi5Lyd72gRc=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_focus.png
+SHA1-Digest: GnNcVfSNeO1m1utEbG+COC9RTmM=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_all_press.png
+SHA1-Digest: 1+HSgR4NiOrrODQT/jcXtRKMNMs=
+
+Name: res/drawable-hdpi/widget_music_btn_next_normal.png
+SHA1-Digest: lNJEI7giB/GwHoEuMnDh2YeG82E=
+
+Name: res/drawable-hdpi/tw_action_bar_icon_download_holo.png
+SHA1-Digest: 55/ENn42X1zm46E03U9CCgtNgv4=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_ff.png
+SHA1-Digest: fjrb9mkoag6Fl0hXt/f3ZfJkAp8=
+
+Name: res/layout/list_header_select_all.xml
+SHA1-Digest: YLMUgdCyBjCcaaaieNGqIi9Aorc=
+
+Name: res/drawable-hdpi/music_play_menu_rep_1_press.png
+SHA1-Digest: Dt9ddh2OKBxPQSg9QULWFtjkxZE=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_on_focus.png
+SHA1-Digest: +GgEL2asTamXI8DLT+PRalPV7wk=
+
+Name: res/drawable-hdpi/quick_panel_music_pause_press.png
+SHA1-Digest: roY5AMApAASBOKCtzdtxQuk1VJA=
+
+Name: res/layout/media_info_list_subtitle.xml
+SHA1-Digest: xo7KQNt0Htm+sqKSggNS1AhTsq0=
+
+Name: res/drawable-hdpi/music_album_cover_bg.png
+SHA1-Digest: n79oRJ6aPTsfwU8FVX2LZGLPzss=
+
+Name: res/drawable-hdpi/music_play_control_pause.png
+SHA1-Digest: cch9PPUFMsJXb+x6gRl8A2FG3AE=
+
+Name: res/drawable-hdpi/music_volume_controller_popup_bg.9.png
+SHA1-Digest: REnnOvSZN6Xqc3Kvn64CWJVDOyY=
+
+Name: res/drawable-hdpi/music_player_progressive_focus.png
+SHA1-Digest: LwTg2IxVPaXdB/MSffXuKG9u6lM=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_icon_call_thumbnail_press.
+ 9.png
+SHA1-Digest: N7JXTV0Fp1dsBgjUGMDtMLPoDr8=
+
+Name: res/xml/searchable.xml
+SHA1-Digest: eFYyN4eLqlNSlZYl0VoNvy/LDRM=
+
+Name: res/drawable-hdpi/tw_list_section_divider_selected_holo.9.png
+SHA1-Digest: 6ejO2hGWQID0OArKSHpiZghhcRw=
+
+Name: res/drawable-hdpi/music_player_thumbnail_press.png
+SHA1-Digest: mkSLnQirPPBhqzEJ+j/67f5HyHs=
+
+Name: res/drawable-hdpi/music_fullplayer_popup_scrubber.png
+SHA1-Digest: Xlx6kWAjjk/CX+PeIEvLLOEesE8=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_mute.png
+SHA1-Digest: wSjZ+xGt/g7RRMqwuV59J3WHKPM=
+
+Name: res/drawable/widget_control_play_btn.xml
+SHA1-Digest: CoWmrmvgh7vYM8vUXMhWxLBzTSI=
+
+Name: res/drawable-hdpi/quick_panel_music_play.png
+SHA1-Digest: 1tK5q94jXixFfvITFERG8qr8GRQ=
+
+Name: res/layout/music_setting_menu_reorder_item.xml
+SHA1-Digest: LvhVbPDuDeT5ngFPvfIjMHRAv3k=
+
+Name: res/drawable-nodpi/progress_ear_shock_holo_dark.9.png
+SHA1-Digest: vbANrCSHB6cnnQvlsjZcdBkUlZw=
+
+Name: res/drawable/music_play_tw_volume_progressive_point.xml
+SHA1-Digest: r711lPTCSjCh/TuhUG80QdcTEcY=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_on_normal.png
+SHA1-Digest: MHCIdZBkTzRJxJPDQwQ72jBBg0U=
+
+Name: res/mipmap-xxxhdpi/music_icon.png
+SHA1-Digest: LbiBibF++Lqnj/MO/Neo9+b7gK4=
+
+Name: res/mipmap-xhdpi/music_icon.png
+SHA1-Digest: kHCoFpcV7gDK3NofUAqU7pjcPvw=
+
+Name: res/drawable-hdpi/music_easymode_progress_bg.9.png
+SHA1-Digest: daoL/XHHRXZWe3GVUhiepHOTKqg=
+
+Name: res/drawable-hdpi/music_fullplayer_progress_primary.9.png
+SHA1-Digest: OdgNimepu5qxpagzN1JB7PuLuHo=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_pause.png
+SHA1-Digest: Ptqxtkr4AtzsGT3vSRt63NXT5vE=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_rew_press.png
+SHA1-Digest: afdLH/0JLD4qt/QrLQs/jJCx7w0=
+
+Name: res/layout/music_player_side_cast_grid_view_item.xml
+SHA1-Digest: nH0Fj2DAudohqNbJQO5vpm4tMMg=
+
+Name: res/drawable-nodpi/tw_preference_contents_list_left_split_defaul
+ t_light.9.png
+SHA1-Digest: S4eTtP+S2VoCrIg1snbC1EWpqI4=
+
+Name: res/layout/music_selector_list_activity.xml
+SHA1-Digest: OLghCZBSfegO5jepoQBgW5ZKcwQ=
+
+Name: res/drawable-hdpi/tw_action_bar_sub_tab_bg_holo.9.png
+SHA1-Digest: QZXkWCEQSvP70AsbqxQy3khZdC8=
+
+Name: res/drawable-hdpi/music_play_menu_list_focus.png
+SHA1-Digest: qByIxm7MfdMtV1Y6BJueg+E8WLY=
+
+Name: res/layout/music_player_control_button.xml
+SHA1-Digest: woxAPTQKb22lpw6LASUp6EytfWc=
+
+Name: res/layout/music_player_control.xml
+SHA1-Digest: gY/RQ6DvqbhNaOlSF5GUGZluKfM=
+
+Name: res/drawable-nodpi/music_list_line.9.png
+SHA1-Digest: UA4l1CoMU1+xP3RtVTmfKoeEqUg=
+
+Name: res/drawable-hdpi/music_play_control_rew_focus.png
+SHA1-Digest: 7L9AbImpmjdE4bGGgotFK/6z4fY=
+
+Name: res/anim/lyric_push_down_out.xml
+SHA1-Digest: 7rqV0rdVFo8a6FbxuPcxTCZ/kC0=
+
+Name: res/drawable/detail_arrow_right.xml
+SHA1-Digest: K41h/oPO4xLSsoLt947hxpLVKHk=
+
+Name: res/drawable/music_play_menu_star_off_btn.xml
+SHA1-Digest: 8kNGABPxT2nU2eTDn94bFUpsZ50=
+
+Name: res/layout/music_player.xml
+SHA1-Digest: E9smSWFNvpRLUhlZTpNZC65+pZE=
+
+Name: res/layout/list_item_text_count_one_line.xml
+SHA1-Digest: pTkzivvUnrSQB3duOgsU5CtGhkc=
+
+Name: res/layout/list_cover_view_album.xml
+SHA1-Digest: NxHekTOpL9j0pE89r/NiBCfVvfY=
+
+Name: res/drawable-hdpi/tw_list_section_divider_focused_holo.9.png
+SHA1-Digest: SaV3DBeMagLHsvmLCzxBEqhycSw=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_off_focus.png
+SHA1-Digest: z4jjSMlyvumQwcXUwN0SqpZGPjI=
+
+Name: res/drawable-hdpi/tw_seekbarbubble_background.9.png
+SHA1-Digest: oGg7dzFaHz2YR0WVofzCNiLjtFg=
+
+Name: res/drawable-hdpi/music_library_album_detail_frame.png
+SHA1-Digest: XY0Aq3zQuGPz3DSvS1RycG3EuA8=
+
+Name: res/drawable/detail_arrow_left.xml
+SHA1-Digest: 27VkB8Q4LX/rwjRwJGHYiBaNuMc=
+
+Name: res/layout/list_item_albumart_icon.xml
+SHA1-Digest: b5YYOIxTpDW6pI1FUyqmT9k4XvM=
+
+Name: res/layout/list_cover_view.xml
+SHA1-Digest: yG53Foa1L2R9kNZ7+nlI33RxWIs=
+
+Name: res/drawable/actionbar_detail_search_btn_selector.xml
+SHA1-Digest: 1d/PRPaZEtKOl4hKuDgfVEzCIJo=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_on_shuffle.png
+SHA1-Digest: Fwdws+rDtflY84caHfQ+E+q4WB4=
+
+Name: res/drawable-hdpi/music_play_menu_on_shuffle_focus.png
+SHA1-Digest: PctUO4ollHx5pJ7tUEmi62IBbiM=
+
+Name: res/animator/recommended_music_tilted_return.xml
+SHA1-Digest: yhljn2x082yMHjv6915IelIk6BQ=
+
+Name: res/layout-land/list_cover_view.xml
+SHA1-Digest: AiNwnzMhzfF5eGBU2crcEiGYJl4=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_all_focus.png
+SHA1-Digest: /H8MxZ66SZfJa07PNq3yV/rIjEo=
+
+Name: res/drawable/music_play_menu_repeat_1_btn.xml
+SHA1-Digest: 5NGZUKmvb5229TsP+GPrdj6rVxc=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_search_normal.png
+SHA1-Digest: J0xrsNCaJnJJKqDE+G0iFp6H4DU=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_mute_focus.png
+SHA1-Digest: KV/ZrV1272YeEewEoyslVSP6qww=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_mute_press.png
+SHA1-Digest: ZuHLNZ+/neOMgpKF/vVmNJ1VjeM=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_favorite_press.png
+SHA1-Digest: h7b+pJ5cWBA6bdFwqMuyuBgZ4HE=
+
+Name: res/drawable-hdpi/music_play_menu_favorite_off.png
+SHA1-Digest: XTtEEEOF28QUPgdLViuRDeB+XW0=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_all_focus.png
+SHA1-Digest: /5jFDTPMZrUU9Q++RwS4sI9ZYZM=
+
+Name: res/drawable-hdpi/music_library_default_large.png
+SHA1-Digest: ciE2yaOPN6wxImTyfDJIs+Xdxlg=
+
+Name: res/drawable-sw320dp-hdpi/music_library_default_medium.png
+SHA1-Digest: WOIYrpg5o2TI4aMx7mqYoWcWOSQ=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_pause_focus.png
+SHA1-Digest: pTTa2Cjksw6DrWFw0pgOb0OE//Q=
+
+Name: res/drawable-hdpi/music_library_artist_default.png
+SHA1-Digest: l93QAtde2DhgNg9IfAPFFSv4p5I=
+
+Name: res/layout-land/user_eq_control_bar.xml
+SHA1-Digest: sR9tnTWyfPiScn4a1C6om1Mma5M=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_icon_call_thumbnail_focus.
+ 9.png
+SHA1-Digest: lqsV2JaWMHtedO22TWX01uD398g=
+
+Name: res/anim/player_fling_to_right.xml
+SHA1-Digest: ovsUfsNwTnJfiO9I3D6y4wz/khM=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_favorite_off.png
+SHA1-Digest: VeH/r5xPJvF93j2CRwfKpMs17Tg=
+
+Name: res/drawable/music_play_tw_progressive_point.xml
+SHA1-Digest: HGuDhETLzlYn9qViAsMqWpYrtGA=
+
+Name: res/layout/custom_action_mode_view.xml
+SHA1-Digest: XFCAXVEpfsEymkyy84DCC1siZrk=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_play.png
+SHA1-Digest: rJvuHRCg7Hwlu88U+1OkrtSqfpY=
+
+Name: res/drawable/quickpanel_btn_ff.xml
+SHA1-Digest: ausmZcV2A1VxhhUvi4dU1ohR/co=
+
+Name: res/layout/tab_indicator.xml
+SHA1-Digest: dBE75+qo41R+R4HHGqP2xLj9oUs=
+
+Name: res/drawable-hdpi/music_play_menu_rep_all_press.png
+SHA1-Digest: 0KEFxlo50czsuFAO6fwvx4hFFUQ=
+
+Name: res/drawable-hdpi/music_noitem.png
+SHA1-Digest: g1ZkQuvLQe5eIt+0IgKsrbZ85XQ=
+
+Name: res/layout/media_info_header.xml
+SHA1-Digest: ILoi9OzEEwVPEEIJNB3GEwXi5+o=
+
+Name: res/layout/list_content_reorder.xml
+SHA1-Digest: Ng/D442S0nxepYXTghDDD+xKk8A=
+
+Name: res/layout/music_no_item.xml
+SHA1-Digest: 7g25EJtI6RHzWrbA/e6me0hFM4k=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_stop_focus.png
+SHA1-Digest: cWweDJcSv1Uc5VoTu/30hZcWIyI=
+
+Name: res/drawable-hdpi/tw_tab_divider_holo.9.png
+SHA1-Digest: Cg+yEfgEdgdXIAkYS03q09mLy5Q=
+
+Name: res/animator/recommended_music_click.xml
+SHA1-Digest: wmA+R9l/04trpMN4yqwmqi7fxe8=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_close_focus.png
+SHA1-Digest: 3EMnO28sRKmDbqOjsa9WGxB8hto=
+
+Name: res/menu/header_search_option_menu.xml
+SHA1-Digest: c6HZnblp/fys7wopWCEPnlV5yA8=
+
+Name: res/layout/widget_list_item_track.xml
+SHA1-Digest: PrEvNRCC68RSMynhVML15TpiydI=
+
+Name: res/raw/fog_texture_model_fragment_shader
+SHA1-Digest: gcs+HhtdGlIJPn4trj6Atziqnfs=
+
+Name: res/drawable-hdpi/music_player_uhq.png
+SHA1-Digest: yX0n0RUgdLEAFGZh8cN47qwMU48=
+
+Name: res/drawable-nodpi/tw_preference_contents_list_left_split_defaul
+ t_press_light.9.png
+SHA1-Digest: GhbavqvODNomBoTF5THWEE+qJE8=
+
+Name: res/drawable-nodpi/progress_bg_ear_shock_holo_dark.9.png
+SHA1-Digest: CSA1GSo5oW7PH1CgqZFCqukdyxg=
+
+Name: res/drawable/widget_control_prev_btn.xml
+SHA1-Digest: 6mldniYUeKmlW4S9if5sKAWq6Lc=
+
+Name: res/layout/media_info_list_layout.xml
+SHA1-Digest: SOGmKVKEE6mojYrPJMBFaSTD4Xw=
+
+Name: res/xml/music_widget_info.xml
+SHA1-Digest: ho48rxIS0VEFB9OoPtvrbX+fw7o=
+
+Name: res/drawable/tw_progress_secondary.xml
+SHA1-Digest: dfip7+ir3nffWhrTIpF1XZBl6CI=
+
+Name: res/drawable/widget_control_pause_btn.xml
+SHA1-Digest: rRWJZeqrFEO23KJV7JVfvYjNSlQ=
+
+Name: res/drawable/music_play_menu_shuffle_off_btn.xml
+SHA1-Digest: /qGwS02kyWR/GLJwqoawDFSvskY=
+
+Name: res/drawable/music_play_volume_mute_btn.xml
+SHA1-Digest: QPTWk9GHjUo4r6WKzwZyclmbenM=
+
+Name: res/drawable-hdpi/music_play_menu_rep_1.png
+SHA1-Digest: QxZ2j4wd1+9TDE9A6XMhGeRLQCs=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_off_shuffle.png
+SHA1-Digest: NMxGjHvzU9NEw0wJ6XouYSYb9QE=
+
+Name: res/drawable-hdpi/stat_notify_voice_input.png
+SHA1-Digest: xbCFPyQWqP8WsHBXHMZZXPCv+VI=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_all_normal.png
+SHA1-Digest: Bmjzd21N/y0IlggXY+feQxYNfHI=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_all_press.png
+SHA1-Digest: gEfl+OnEEkUnyZacabbABLG6mu4=
+
+Name: res/drawable-hdpi/music_play_menu_rep_1_focus.png
+SHA1-Digest: Hgih5PNkjzDVzTl6jWAb6tBScn4=
+
+Name: res/drawable/quickpanel_btn_pause.xml
+SHA1-Digest: bCFMGAimB3+04DyH93kFCthrdf0=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_normal.png
+SHA1-Digest: GZJZw/eXmcUqodg/26qDmDacFJ8=
+
+Name: res/layout/music_main_tab_fragment.xml
+SHA1-Digest: Xh08a2DeR3B/X/x874XnL+CcrGA=
+
+Name: res/drawable-sw320dp-hdpi/tw_scrubber_control_pressed_holo.png
+SHA1-Digest: BjJhuX4OcZlpV0jOYw0iaxkP48w=
+
+Name: res/drawable-hdpi/music_play_control_sa_focus.png
+SHA1-Digest: tPyTilUIIp+ughxPUere4Es/Wsk=
+
+Name: res/drawable-hdpi/music_play_menu_addplaylist_press_select.png
+SHA1-Digest: 9cqJc17N1LgduVOHotKqdlJp4H0=
+
+Name: res/drawable-hdpi/widget_music_btn_prev_focus.png
+SHA1-Digest: kntPRKiHyWMI4Ez9HzNhvLRj3Po=
+
+Name: res/drawable-hdpi/quick_panel_music_close.png
+SHA1-Digest: d5JtZK/lWTIr7JWn6KaLBgokVp0=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_favorite_on.png
+SHA1-Digest: iA+t0y1PVciBHUb/n0BFp0bvQ9U=
+
+Name: res/drawable/music_player_easymode_seekbar.xml
+SHA1-Digest: j8ich+CgfGJZ9GM4KMCVjezT9w4=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_pause_press.png
+SHA1-Digest: 69yX+O2GqklAiY31Bf7+08P1dc4=
+
+Name: res/color/music_player_nowplaying_list_text2_color.xml
+SHA1-Digest: sSnzGIzQcS+GZRHGWNCEDJr7o7A=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_stop_press.png
+SHA1-Digest: YCABLhwOPJ6B5gdFv9qSmTDCcxs=
+
+Name: res/animator/playlist_fade_out.xml
+SHA1-Digest: SwGh82CQ/wc00m781npRa/MIIj4=
+
+Name: res/drawable/progress_dual_color.xml
+SHA1-Digest: baK7bNJ/h8CFS87OH3IMVvo2ok4=
+
+Name: res/anim/player_fling_to_left.xml
+SHA1-Digest: E+uuugejxzI8GgIhDQJ59exR8Do=
+
+Name: res/drawable-hdpi/music_detail_arrow_left.png
+SHA1-Digest: 65+NlSo3ax4ZbjimlRVXQrJD23w=
+
+Name: res/drawable-hdpi/quick_panel_music_rew.png
+SHA1-Digest: vnVqYay4anoLhTREQTt+9v38GX4=
+
+Name: res/drawable-hdpi/music_detail_arrow_right.png
+SHA1-Digest: WkdhjjkcAUUBCyAB3YH4p078Urs=
+
+Name: res/drawable-hdpi/music_volume_controller_launch_focus.png
+SHA1-Digest: HiYvIbV85H/E61LwrZO/XSSW3Ho=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_play_focus.png
+SHA1-Digest: FNFIae16FV9GtiMRF4Yq0Xx0Srk=
+
+Name: res/layout/list_item_albumart_text_two_line2.xml
+SHA1-Digest: B9ls4IxZ+RRc69zU1MMMCGk4or4=
+
+Name: res/layout/media_info_plain_layout.xml
+SHA1-Digest: mKfA9jimfBHLNanRte5f+XWwIFo=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_rew_focus.png
+SHA1-Digest: cmQwE/LgqXYKh5OyLQ6uS5XxCBE=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_launch.png
+SHA1-Digest: YbnjoprzL5CU/7IQlFxcJz7K0vE=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_on_shuffle_press.png
+SHA1-Digest: TRjEAtebAPmLzjL+gZa+9kxzrBY=
+
+Name: res/drawable-hdpi/music_library_tracks_shuffle.png
+SHA1-Digest: 9xYV7fnCljYb9bvyDpQnNknX1No=
+
+Name: res/drawable-hdpi/music_player_progressive_ing.png
+SHA1-Digest: R4MBChzW7OPqdT0NCjYGlHboX0E=
+
+Name: res/drawable/list_shuffle_icon.xml
+SHA1-Digest: MRsSXnWSFCvoxdsqgw+EaEXXe8U=
+
+Name: res/drawable-land-hdpi/music_fullplayer_album_art_bg.png
+SHA1-Digest: GGe9mZlB0RwfTUVtEOX2/xdZYik=
+
+Name: res/drawable-nodpi/widget_shadow.9.png
+SHA1-Digest: nNBiUG6fCg1VFqIeih9Cpq1p41c=
+
+Name: res/drawable-hdpi/music_volume_controller_mute.png
+SHA1-Digest: jLCxX5mOlmnKqxxCwEBrCRKVCDo=
+
+Name: res/layout/list_item_title_image.xml
+SHA1-Digest: /C7dN4+JAUiVgXQZZ6Vv6no2SiE=
+
+Name: res/drawable-hdpi/widget_music_btn_shuffle_on_press.png
+SHA1-Digest: X7TEf8S9M13wMId7LdEHeHB/Xf8=
+
+Name: res/drawable-hdpi/music_play_control_pause_press.png
+SHA1-Digest: boUtcLwVqfNsNh5pGKZSJkrGc18=
+
+Name: res/drawable-hdpi/tw_list_section_divider_index_holo.9.png
+SHA1-Digest: DMQEvc+qL22qcRnNkbBrVJcyC5Y=
+
+Name: res/drawable-hdpi/music_list_nowplaying_02.png
+SHA1-Digest: zbI704KuR6mBdKE9YYuKZgFufzo=
+
+Name: res/drawable/music_albumart_default_background.xml
+SHA1-Digest: IC5WAAAploHKRYFg6MHxvxiSCzE=
+
+Name: res/drawable-land-hdpi/tw_no_item_bg_holo.png
+SHA1-Digest: gR78KbOMgkRbCo2DL6bZ2fYVAeI=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_rew.png
+SHA1-Digest: 31+fdCz6xwg44mGKCOVR2WCQgQE=
+
+Name: res/drawable-hdpi/music_fullplayer_popup_scrubber_press.png
+SHA1-Digest: hi98uQRUwDa9n16MEjBJURqTvzE=
+
+Name: res/anim/library_track_nowplaying_ani.xml
+SHA1-Digest: LWX9x09AlyBkkZpITmNzqhJb2hc=
+
+Name: res/layout/media_info_list_album_item.xml
+SHA1-Digest: c5276BNYUM29LlGW1JSfZwY7QGY=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_ff_press.png
+SHA1-Digest: qsfX5kUsvntypcdztaxYmXRnWJU=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_off_shuffle_press.png
+SHA1-Digest: Mb+zaMvhegc/nS5vrYrnDeYurw0=
+
+Name: res/drawable-hdpi/quick_panel_music_ff_focus.png
+SHA1-Digest: zDO17BxE7SNNVb6MxpCI3yhVNiE=
+
+Name: res/drawable-hdpi/music_play_menu_rep_all.png
+SHA1-Digest: PZid8iQ/FKlBWG5EQNkhsROjX1U=
+
+Name: res/drawable-hdpi/widget_music_btn_play_press.png
+SHA1-Digest: TBk4h0s5XKwiNxdaL4q/yd8m1jM=
+
+Name: res/drawable/music_play_control_sound_alive_btn.xml
+SHA1-Digest: x/+OxI/dhRxI3hh9W3w5HD4lYaE=
+
+Name: res/drawable-hdpi/quick_panel_music_play_focus.png
+SHA1-Digest: 2M/xALudJrW0vtEahAJ2FatBCdo=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_icon_mini_music.png
+SHA1-Digest: qKv5N6pG5HMNor1O4/WFmBWI1+o=
+
+Name: res/layout/music_player_title_bottom.xml
+SHA1-Digest: jmQxwE5HwNTsJLa8SfLMrTZzO74=
+
+Name: res/drawable/tab_indicator_selector.xml
+SHA1-Digest: LV+D44oNsA99rGqR8LjkcijShW4=
+
+Name: res/drawable-hdpi/music_play_menu_addplaylist.png
+SHA1-Digest: MzZfZC69a4gWQo0ARBSJ3fWuMgo=
+
+Name: res/drawable-sw320dp-hdpi/icon_shuffle.png
+SHA1-Digest: wCA+aLO1QHJ+fslBF5yxKEDWFcI=
+
+Name: res/drawable-hdpi/music_easymode_progressive_ing.png
+SHA1-Digest: TKymsJi4AL0iOC81L3NQnidYp4g=
+
+Name: res/drawable/music_play_control_pause_btn.xml
+SHA1-Digest: L176Gq/eUTLe4jevc8PZkFW6YSg=
+
+Name: res/drawable-hdpi/music_library_add_playlist_02.png
+SHA1-Digest: qDVuIkAZ/cgE2M3Bd5jJtajDf1g=
+
+Name: res/drawable-hdpi/music_fullplayer_progress_secondary.9.png
+SHA1-Digest: 7jI6wOCNG/msBOtfQHluL5RC37c=
+
+Name: res/drawable-hdpi/widget_music_btn_play_normal.png
+SHA1-Digest: vcAwE2nsmXA+G7JKbBx/8x8c19M=
+
+Name: res/drawable-hdpi/music_detail_arrow_left_dim.png
+SHA1-Digest: 3LMXh1oN+2wgsjbh3zTP8iCKj/w=
+
+Name: res/layout/query_browser_activity.xml
+SHA1-Digest: XWFmvP4ayBVgevqlZr0E28hlT6w=
+
+Name: res/drawable-hdpi/music_play_menu_on_shuffle_press.png
+SHA1-Digest: YppcIz4zQwCFLujpEniEBEAYuXw=
+
+Name: res/drawable-hdpi/music_library_tracks_shuffle_press.png
+SHA1-Digest: zg/xn1KtFcxcIPtlz10YQaMgwlw=
+
+Name: res/drawable-nodpi/playlist_bg.9.png
+SHA1-Digest: u/gnWuUc1osT4KyNx/m2shiXPDY=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_ff_focus.png
+SHA1-Digest: 64VjDc1veRthzqbczd6kFy5jM10=
+
+Name: res/drawable-sw320dp-hdpi/music_volume_controller_launch_focus.p
+ ng
+SHA1-Digest: yYNVccQzTAu8JhgYPoq/aCsutDg=
+
+Name: res/drawable-hdpi/noti_list_album.png
+SHA1-Digest: WerCoW4ZNEmeKq6m+rSH/INXMKY=
+
+Name: res/anim/fade_out.xml
+SHA1-Digest: VXOWKcWBul6Z0/eoQgYxQQkegSQ=
+
+Name: res/drawable/widget_control_repeat_1_btn.xml
+SHA1-Digest: JFwLE1hLKRK7H99wkbrcGIHW/N4=
+
+Name: res/drawable-hdpi/music_play_control_rew.png
+SHA1-Digest: F1ZV0hnbtX2k5Z+dJbDc3qRIDBs=
+
+Name: res/layout-land/list_cover_view_text.xml
+SHA1-Digest: ZNluvd+dO+pIInnh96b4Uwv6nBc=
+
+Name: res/drawable-hdpi/music_play_control_play_focus.png
+SHA1-Digest: Ix7y3AQWuYznHvrRB98gU3dWA+Y=
+
+Name: res/drawable/music_play_menu_repeat_all_btn.xml
+SHA1-Digest: 2WxTSAv6wsAmmUEm7rfGPDWk0U0=
+
+Name: res/drawable-hdpi/widget_music_btn_repeat_1_normal.png
+SHA1-Digest: IkR84IyESoVGFVaxwoDNTbxJmlI=
+
+Name: res/layout/list_item_albumart_button.xml
+SHA1-Digest: LkJ5rT/di8KdtF2HnBIq4xREly0=
+
+Name: res/drawable/quickpanel_btn_close.xml
+SHA1-Digest: Pt/PUUANM4SZiihCNKVUXGdBDtY=
+
+Name: res/animator/playlist_fade_in.xml
+SHA1-Digest: kBjEfxcwxKg4SZclP5xT6jM4w90=
+
+Name: res/menu/list_common_option_menu.xml
+SHA1-Digest: 2wtkkRWo0TA/vn/YDHwxQR3M7ZM=
+
+Name: res/drawable-hdpi/music_play_control_ff_focus.png
+SHA1-Digest: Yj6un5MiLRyQjG3vMHjeaavnibY=
+
+Name: res/drawable-hdpi/music_library_default_small.png
+SHA1-Digest: c6ek1IqeJ3ix908rmmfclcxlJUY=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_edittitle_normal.png
+SHA1-Digest: GHPf7dva3JuWHepPZ4XRK26YGCk=
+
+Name: res/anim/lyric_push_up_in.xml
+SHA1-Digest: bQVpu3MqDD8ciVaQY4eX3M0TrR4=
+
+Name: res/drawable-hdpi/widget_music_btn_next_focus.png
+SHA1-Digest: 90b9wyU9iAfSq7GFd94zJ0Ij0M8=
+
+Name: res/drawable-hdpi/widget_music_btn_next_press.png
+SHA1-Digest: l4L/ZRqYDBPM+f+4qaggXyihhV4=
+
+Name: res/drawable-sw320dp-hdpi/list_thumbnail_dummy.png
+SHA1-Digest: yzzjVEQV0gfujSxE1hAWgFbhodE=
+
+Name: resources.arsc
+SHA1-Digest: zkRv5a/9pfI7JeBabomC7EAI+tc=
+
+Name: res/drawable-hdpi/music_library_add_playlist.png
+SHA1-Digest: Tc40MH6AVqdmSuRcVEqThOIKEyM=
+
+Name: res/drawable-hdpi/widget_music_preview.png
+SHA1-Digest: 8Wu592JJ/SGLX51bAwkuomi5G00=
+
+Name: res/layout/list_grid_item.xml
+SHA1-Digest: 5mPGeKnCyCvn01m3npEi/Zq/BGY=
+
+Name: res/drawable-hdpi/music_miniplayer_progressive_press.png
+SHA1-Digest: pos6oL3P0/a4q6q13HeVwaTm+gA=
+
+Name: res/drawable-sw320dp-hdpi/music_thumbnail_add_thumb.png
+SHA1-Digest: NR5cHZUh9sgjXlAwSxeMSNVkxio=
+
+Name: res/drawable-hdpi/music_play_menu_favorite_off_focus.png
+SHA1-Digest: 8t+ruVh94E7ZMg8+wf7xanU4/fo=
+
+Name: res/drawable-hdpi/music_fullplayer_progress_bg.9.png
+SHA1-Digest: 32Bk5m/ju/i2EH4EbSzUw7QJDGI=
+
+Name: res/drawable-hdpi/music_fullplayer_sidecast_album_art_bg.png
+SHA1-Digest: MToUOA9ShyLCOKEILfWF7nPbCsA=
+
+Name: res/layout/music_player_head.xml
+SHA1-Digest: EGZpJTL5ZgByGNF2Kr25evefCk8=
+
+Name: res/anim/dialog_fade_in.xml
+SHA1-Digest: T1Im7nlrDBP3FFDxpXinQwEMQEg=
+
+Name: res/layout/music_main_pager_activity.xml
+SHA1-Digest: 3W4Jcpw3YsCSgGzUlYd7DaAJOm0=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_favorite_on_focus.png
+SHA1-Digest: XL6+q4m/clX6/xlhGf42TYtpX24=
+
+Name: res/drawable-hdpi/music_play_menu_off_shuffle_press.png
+SHA1-Digest: 5bIOox+YwO2ClMJFKwnbHDDYC+E=
+
+Name: res/mipmap-hdpi/music_icon.png
+SHA1-Digest: d58fofYYruwnmy1Vpv6wlPGGEm4=
+
+Name: res/drawable-hdpi/music_play_control_play.png
+SHA1-Digest: +a6VNVI7J1DpfD6J+TCoMYwO1jY=
+
+Name: res/mipmap-xxhdpi/music_icon.png
+SHA1-Digest: ZcU3Sd1Y/eEYV2O9G9+agYPK0VA=
+
+Name: res/drawable-sw320dp-hdpi/music_thumbnail_nowplaying.png
+SHA1-Digest: wQL1eMixq7aE+sUeznG9qdgbDD8=
+
+Name: res/layout/my_menu_reorder_content.xml
+SHA1-Digest: C7PVt2TxTG3OaKKi6aQ3O+19aoo=
+
+Name: res/layout/list_item_animation.xml
+SHA1-Digest: ET6zrSXSvIdju7nZtMIEntT8BXU=
+
+Name: res/drawable-hdpi/quick_panel_music_rew_press.png
+SHA1-Digest: zrIuXg9ERgMNmqSjhbyggkHgMyU=
+
+Name: res/drawable-hdpi/music_library_add_playlist_now_play.png
+SHA1-Digest: sg/D7vQyyeBQOHaDe9EMwIUovsg=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_ff_focus.png
+SHA1-Digest: Wd/D7SlAL8uAfjSi5ANWeB9bxVU=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_close.png
+SHA1-Digest: jJTqzI/nMSytS1WIx+qPAJbsB5E=
+
+Name: res/drawable-hdpi/music_play_control_rew_press.png
+SHA1-Digest: +o35ct3ZCe2IMNuve4jpmAJURP4=
+
+Name: res/drawable/quickpanel_btn_play.xml
+SHA1-Digest: SWdbnVIB6Gn9+Ej8N0AA2zP6Maw=
+
+Name: res/drawable-hdpi/noti_list_divider.9.png
+SHA1-Digest: dHv7P1hxJw6JD6k/fcDi3GO0YW8=
+
+Name: res/drawable-hdpi/tw_toast_frame_holo_dark.9.png
+SHA1-Digest: Xkzb/W5rxW7WG7Z/OfqHVF3KQLk=
+
+Name: res/layout/set_as_activity.xml
+SHA1-Digest: YJFNJzm+Q4vJnLSh8+5/jimHRqY=
+
+Name: res/drawable-sw320dp-hdpi/default_music_list_m.png
+SHA1-Digest: hTRDelPLkwUrUREqCnWWBlwJP04=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_rew_press.png
+SHA1-Digest: ggmEl4c5d+PImjPrxjlnsn0PTkM=
+
+Name: res/drawable-sw320dp-hdpi/quick_panel_music_play.png
+SHA1-Digest: O/Ajssz0GqbDPoTreR1HzRoiJOQ=
+
+Name: res/drawable-sw320dp-hdpi/default_music_list_l.png
+SHA1-Digest: ocBLKpJHTqFn84KNDNNdRzMZsJ0=
+
+Name: res/drawable-hdpi/music_player_progressive_press.png
+SHA1-Digest: pZj6M6vKWHnewaCbqiOGfoC032k=
+
+Name: res/drawable-sw320dp-hdpi/thumbnail_ic_folder.png
+SHA1-Digest: zDVb9gR4IyXpGjD45NKcF4qEQGY=
+
+Name: res/layout/list_item_track_reorder.xml
+SHA1-Digest: 1vIs75tRDz+m//0U4pTJZxOZlrU=
+
+Name: res/layout/list_grid_view_stub.xml
+SHA1-Digest: /5v62NfxOhYhCbzU/vltDvAR3ZI=
+
+Name: res/drawable/music_play_control_list_btn.xml
+SHA1-Digest: YpgWQCd9YXT5cskZB8++JEc5GGI=
+
+Name: res/layout/custom_action_mode_title_view.xml
+SHA1-Digest: lPUYz+8jUoxDJ3aaxc+er/Eyxns=
+
+Name: res/drawable-hdpi/music_library_artist_thumbnail_more.png
+SHA1-Digest: f2PltTU0n4BApjRQT5Wlw1J5ddo=
+
+Name: res/drawable-hdpi/tw_tab_selected_focused_holo.9.png
+SHA1-Digest: o17vLLIu+IxiVUfoq2ErdJvaz0M=
+
+Name: res/layout/music_main_tab_activity.xml
+SHA1-Digest: +3j2CMUP7vYO/Ej7XVqtU8PhGHQ=
+
+Name: res/menu/sound_alive_option_menu.xml
+SHA1-Digest: 9UsPXg59n+xDo5oyUQUckPlgbmI=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_ff_press.png
+SHA1-Digest: 4BB2KkVxh/m0CsqNvTowTjIkITk=
+
+Name: res/layout/music_player_volume_panel.xml
+SHA1-Digest: ZXEUkT3TK1jQ3vGgRTAoffxjIS8=
+
+Name: res/anim/player_slide_up_out.xml
+SHA1-Digest: huac9h4zcRaeGlayl1yHqFKqHDU=
+
+Name: res/drawable/music_play_menu_star_on_btn.xml
+SHA1-Digest: TffFCIU3upHPLGAY4Z1eXfbuPNM=
+
+Name: res/layout/list_item_albumart_group_two_line.xml
+SHA1-Digest: B99A2oml0WkCgB0iAh2Vm9wp72g=
+
+Name: res/drawable-nodpi/music_library_sub_action_bar_bg.9.png
+SHA1-Digest: P6Yc9tC4KIFf358zbJTqpsKOZ48=
+
+Name: res/drawable-hdpi/music_library_tracks_now_playing_02.png
+SHA1-Digest: cAX9w5KgeQ5ejlezi1UzfPHFBcU=
+
+Name: res/layout/list_content_header_common.xml
+SHA1-Digest: J8MDuAOasuYKcVdoO+d6h5HfCSo=
+
+Name: res/drawable-hdpi/quick_panel_icon_call_thumbnail_press.9.png
+SHA1-Digest: xwBaTgecee/HWjsFOLkCxtG7IQM=
+
+Name: res/drawable-nodpi/help_popup_picker_bg_w_01.9.png
+SHA1-Digest: Fm8GU4IQ00HrDBqLlmV1AJs6JXs=
+
+Name: res/drawable-hdpi/music_play_menu_more_focus.png
+SHA1-Digest: JfbfcvPQ0BFXxlK7HEoR2kkOUcQ=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_favorite_off_focus.png
+SHA1-Digest: moCDT0iyJ0wlzW2lgxA8gQubDoo=
+
+Name: res/anim/player_fling_from_right.xml
+SHA1-Digest: D0SzwLHF6NnWZxBG02melVuhZZU=
+
+Name: res/drawable/music_play_menu_repeat_off_btn.xml
+SHA1-Digest: uWFTAYeSvxv9G5dYNTQs+tSqW/s=
+
+Name: res/drawable-sw320dp-hdpi/music_play_menu_rep_off.png
+SHA1-Digest: HteRKRCygkGBHmut2HCy0X+YcnA=
+
+Name: res/menu/list_common_action_mode_menu.xml
+SHA1-Digest: 3//t+N2SJWnWgkpocghe5cE6N6o=
+
+Name: res/anim/now_playing_list_up_in.xml
+SHA1-Digest: HgrdcIo0zI3PJDZVD+2BotY9x3s=
+
+Name: res/drawable-hdpi/music_volume_controller_mute_focus.png
+SHA1-Digest: WSTRH5n3N0GBqQvk8q83xfN9CUI=
+
+Name: res/drawable-hdpi/tw_spinner_ab_default_holo_am.9.png
+SHA1-Digest: pdT3RBRgRXBmQI0DINyCfRNOSPs=
+
+Name: res/drawable-hdpi/widget_music_btn_pause_focus.png
+SHA1-Digest: /yndPZ7ejgWIUyuYHxJUKwm6J90=
+
+Name: res/menu/selection_popup_menu.xml
+SHA1-Digest: TcN+2WIg4iBejl0zAtKFPZz76n0=
+
+Name: res/drawable-sw320dp-hdpi/music_play_control_rew.png
+SHA1-Digest: 53Bh6it+W/thQKP/+Bucf+tdRSE=
+
+Name: res/drawable/quickpanel_btn_rew.xml
+SHA1-Digest: S4cuHNMMgWTTilBofn6FQ+9u9l0=
+
+Name: res/drawable-hdpi/music_library_device_ic_refresh.png
+SHA1-Digest: auWfoeDtI0aCv/fyiim+g5Ttsmg=
+
+Name: res/layout/full_player_album_view_phone.xml
+SHA1-Digest: ULxgcCtbiz7iHK/a6FBLzwKoNrM=
+
+Name: res/drawable-hdpi/music_play_menu_off_shuffle_focus.png
+SHA1-Digest: YfQANe6IsjBfUWJQXm8si85+A6I=
+
+Name: res/drawable-hdpi/tw_spinner_ab_pressed_holo_am.9.png
+SHA1-Digest: k3yD5YKHPudmWKLf0DIJJjJ61Tg=
+
+Name: res/drawable-hdpi/tw_actionbar_btn_search_disable.png
+SHA1-Digest: esTOaOHGvhTSPVmvG0bVftw2SgY=
+
+Name: res/anim/player_slide_down_out.xml
+SHA1-Digest: QdshiVIoAZJpXPgAHKskiF7v8Ls=
+
+Name: res/drawable-hdpi/music_fullplayer_popup_progress_bg.9.png
+SHA1-Digest: oxBzZTaGqyCZ5GzWhCPGxdUf444=
+
+Name: res/anim/fade_in.xml
+SHA1-Digest: sJHtNWSg2gosm9cbYqtEdngG7mA=
+

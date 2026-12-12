@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="music_player_album_height">492.0dip</dimen>
+    <dimen name="music_player_not_selected_album_height">246.0dip</dimen>
+    <dimen name="music_player_album_height_with_shade">540.0dip</dimen>
+    <dimen name="music_player_album_maring_top_with_shade">105.0dip</dimen>
+    <dimen name="music_player_view_lyric_view_padding_top">139.0dip</dimen>
+</resources>

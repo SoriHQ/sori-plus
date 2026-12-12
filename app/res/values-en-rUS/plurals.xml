@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="drm_can_use_n_times">
+        <item quantity="other">You can use %1$s %2$d times.</item>
+        <item quantity="one">You can use %s 1 time.</item>
+    </plurals>
+    <plurals name="n_tracks_deleted_msg">
+        <item quantity="other">%d tracks will be deleted.</item>
+        <item quantity="one">1 track will be deleted.</item>
+    </plurals>
+    <plurals name="n_playlists_deleted_msg">
+        <item quantity="other">%d playlists will be deleted.</item>
+        <item quantity="one">1 playlist will be deleted.</item>
+    </plurals>
+    <plurals name="n_albums_deleted_msg">
+        <item quantity="other">%d albums will be deleted.</item>
+        <item quantity="one">1 album will be deleted.</item>
+    </plurals>
+    <plurals name="n_artists_deleted_msg">
+        <item quantity="other">All tracks by the selected artists will be deleted.</item>
+        <item quantity="one">All tracks by the selected artist will be deleted.</item>
+    </plurals>
+    <plurals name="n_folders_deleted_msg">
+        <item quantity="other">The selected folders will be deleted.</item>
+        <item quantity="one">The selected folder will be deleted.</item>
+    </plurals>
+    <plurals name="n_genres_deleted_msg">
+        <item quantity="other">All tracks in the selected genres will be deleted.</item>
+        <item quantity="one">All tracks in the selected genre will be deleted.</item>
+    </plurals>
+    <plurals name="n_composers_deleted_msg">
+        <item quantity="other">All tracks by the selected composers will be deleted.</item>
+        <item quantity="one">All tracks by the selected composer will be deleted.</item>
+    </plurals>
+    <plurals name="NNNtrack">
+        <item quantity="other">%d tracks</item>
+        <item quantity="one">%d track</item>
+    </plurals>
+    <plurals name="NNNplaylist">
+        <item quantity="other">%d playlists</item>
+        <item quantity="one">1 playlist</item>
+    </plurals>
+    <plurals name="NNNalbum">
+        <item quantity="other">%d albums</item>
+        <item quantity="one">1 album</item>
+    </plurals>
+    <plurals name="NNNartist">
+        <item quantity="other">%d artists</item>
+        <item quantity="one">1 artist</item>
+    </plurals>
+    <plurals name="NNNgenre">
+        <item quantity="other">%d genres</item>
+        <item quantity="one">1 genre</item>
+    </plurals>
+    <plurals name="NNNfolder">
+        <item quantity="other">%d folders</item>
+        <item quantity="one">1 folder</item>
+    </plurals>
+    <plurals name="NNNcomposer">
+        <item quantity="other">%d composers</item>
+        <item quantity="one">1 composer</item>
+    </plurals>
+    <plurals name="NNNyear">
+        <item quantity="other">%d years</item>
+        <item quantity="one">1 year</item>
+    </plurals>
+    <plurals name="NNNtrackstoplaylist">
+        <item quantity="other">%d tracks added to playlist.</item>
+        <item quantity="one">1 track added to playlist.</item>
+    </plurals>
+    <plurals name="NNNtracksdeleted">
+        <item quantity="other">%d tracks deleted.</item>
+        <item quantity="one">1 track deleted.</item>
+    </plurals>
+    <plurals name="NNNitemssdeleted">
+        <item quantity="other">%d items deleted.</item>
+        <item quantity="one">1 item deleted.</item>
+    </plurals>
+    <plurals name="NNNtracksremoved">
+        <item quantity="other">%d tracks removed.</item>
+        <item quantity="one">1 track removed.</item>
+    </plurals>
+    <plurals name="NNNtrackstonowplaying">
+        <item quantity="other">%d tracks added to now playing list.</item>
+        <item quantity="one">1 track added to now playing list.</item>
+    </plurals>
+    <plurals name="NNNtrackstofavorite">
+        <item quantity="other">%d tracks added to favorites.</item>
+        <item quantity="one">1 track added to favorites.</item>
+    </plurals>
+    <plurals name="NNNsometrackstofavorite">
+        <item quantity="other">%d tracks added to Favorites. Tracks already in Favorites not added.</item>
+        <item quantity="one">1 track added to Favorites. Track already in Favorites not added.</item>
+    </plurals>
+    <plurals name="NNNtracksfromfavorite">
+        <item quantity="other">%d tracks removed from Favorites.</item>
+        <item quantity="one">1 track removed from Favorites.</item>
+    </plurals>
+</resources>

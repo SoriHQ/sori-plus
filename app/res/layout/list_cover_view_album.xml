@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/list_track_single_cover_view" android:background="@drawable/music_library_album_detail_frame" android:layout_width="@dimen/cover_view_album_art_size" android:layout_height="@dimen/cover_view_album_art_size" style="@style/DefaultAlbumArt.Large" />
+</merge>

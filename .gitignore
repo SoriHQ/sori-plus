@@ -1,15 +1,12 @@
-# Samsung's proprietary files and anything derived from them: never commit these.
+# Build output, plus the firmware files and decode workspace used before app/ existed.
+/build/
 /input/
 /work/
-/build/
 *.apk
 *.odex
 *.oat
 *.vdex
 *.dex
-
-# Desktop app build output
-/desktop/build/
 
 # Downloaded tools (scripts/fetch-tools.sh)
 /tools/

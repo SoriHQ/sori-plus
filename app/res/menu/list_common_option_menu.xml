@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:id="@id/menu0" android:orderInCategory="0">
+        <item android:id="@id/select_item" android:visible="false" android:title="@string/menu_select" />
+        <item android:id="@id/delete_item" android:visible="false" android:title="@string/menu_delete" />
+    </group>
+    <group android:id="@id/menu2" android:orderInCategory="20">
+        <item android:id="@id/transfer_to_bt" android:visible="false" android:title="@string/menu_via_bluetooth" />
+        <item android:id="@id/transfer_to_phone" android:visible="false" android:title="@string/menu_via_device" />
+    </group>
+    <group android:id="@id/menu3" android:orderInCategory="40">
+        <item android:id="@id/view_as" android:visible="false" android:title="@string/menu_view_as" />
+        <item android:id="@id/go_to_setting" android:title="@string/settings" />
+    </group>
+    <group android:id="@id/menu4" android:orderInCategory="50">
+        <item android:id="@id/end" android:visible="false" android:title="@string/menu_end" />
+    </group>
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/music_player_nowplaying_list_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:paddingLeft="@dimen/music_player_nowplaying_list_item_left_padding" android:paddingRight="@dimen/music_player_nowplaying_list_item_right_padding" android:layout_width="fill_parent" android:layout_height="63.0dip">
+        <ImageView android:id="@id/uhq_tag" android:layout_marginTop="13.0dip" android:layout_alignParentLeft="true" style="@style/UhqTagInfo" />
+        <ViewStub android:id="@id/list_animation_stub" android:layout="@layout/list_item_animation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ProgressBar android:id="@id/progress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/list_animation" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="5.0dip" style="?android:attr/progressBarStyleSmall" />
+        <com.samsung.musicplus.widget.MatchedTextView android:textSize="19.0dip" android:gravity="center_vertical" android:id="@id/text1" android:layout_marginTop="7.0dip" android:layout_toLeftOf="@id/progress" android:layout_toRightOf="@id/uhq_tag" android:layout_above="@id/text2" android:layout_alignWithParentIfMissing="true" android:layout_marginEnd="@dimen/list_text1_margin_right" style="@style/Text.ListItem" />
+        <com.samsung.musicplus.widget.MatchedTextView android:textSize="18.0dip" android:textColor="@color/music_player_nowplaying_list_text2_color" android:id="@id/text2" android:layout_marginBottom="7.0dip" android:layout_toLeftOf="@id/list_animation" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/list_text1_margin_right" style="@style/Text.ListItem" />
+    </RelativeLayout>
+    <View android:layout_gravity="bottom" android:background="@color/music_player_nowplaying_item_divider" android:layout_width="wrap_content" android:layout_height="1.0dip" />
+</LinearLayout>

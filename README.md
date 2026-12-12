@@ -1,41 +1,35 @@
 # sori-plus
 
 Samsung's 2014 **Music** app (Galaxy Grand Prime / Core Prime), ported to current Android
-**with extra features**. This is a fork of [sori](https://github.com/akkun64/sori),
-the faithful port: everything below "Features" also applies here, and features are layered on
-top as self-contained folders in [`features/`](features/).
+**with extra features**. This is a fork of [sori](https://github.com/akkun64/sori), the faithful
+port: everything under "Port features" also applies here.
 
-Builds install as the same app as sori (`com.sori.music`), so with the
-same signing key they update it in place and keep your library, playlists and play counts.
+Builds install as the same app as sori (`com.sori.music`), so with the same signing key they
+update it in place and keep your library, playlists and play counts.
+
+> [!IMPORTANT]
+> **This repository contains Samsung's app** (its code in `app/smali` and its resources in
+> `app/res`). Keep the repository private, and don't redistribute it or the APKs built from it.
 
 ## Added features
 
 | Feature | What it does |
 | --- | --- |
-| [dark-theme](features/dark-theme/) | Dark library, settings and dialogs (the player was already dark) |
-
-Turn features on or off in [`features/enabled.txt`](features/enabled.txt), then `make build`.
+| Dark theme | Dark library, settings and dialogs (the player was already dark). The light themes are switched to `Theme.DeviceDefault` and the list, header and dialog colours in `app/res/values/colors.xml` are remapped |
+| YouTube Music | Search songs and albums and play them in the app, with radio; save them to the library, where they work like local songs (favourites, playlists, most/recently played) |
+| Playlists | App-owned playlists (`com.sori.music.playlists`), so streamed songs can be in them |
+| Imports | Import a YouTube playlist from its link, or your own playlists with a sign-in cookie |
+| Offline downloads | Download saved songs to play without a connection |
+| Synced lyrics | Lyrics from LRCLIB with the current line highlighted |
+| Queue | The queue and position are kept when the app is closed |
+| Cloudflare WARP | Optional: stream through WARP (pure-Java WireGuard) |
 
 ### Desktop version
 
-[`desktop/`](desktop/) is Sori for Linux: a desktop player in the phone app's style with your
-local music, YouTube Music, synced lyrics and offline downloads. It reuses the streaming
-feature's YouTube code. See [desktop/README.md](desktop/README.md).
-
-### Writing a feature
-
-Create `features/<name>/` with any of:
-
-- `res/`: resource files copied over the app's `res/` (new files or whole-file replacements)
-- `java/`: Java sources compiled into the app (Java 8, Android SDK only)
-- `patch.py`: a function `apply(lib)` that edits the decoded app. `lib`
-  ([`scripts/patch/lib.py`](scripts/patch/lib.py)) has `replace_once`, `replace_all`,
-  `set_resource` and `insert_at_method_start`. Each one fails the build if its target isn't
-  found, so a feature can't stop applying without anyone noticing.
-
-Then add the folder name to `features/enabled.txt`. Every build starts from the clean decoded
-app (`work/pristine`, made by `make prepare`), so editing or disabling a feature takes effect
-on the next `make build`.
+[sori-desktop](https://github.com/akkun64/sori-desktop) is Sori for Linux: a desktop player in
+the phone app's style with your local music, YouTube Music, synced lyrics and offline downloads.
+It keeps a copy of `java/com/sori/plus/{yt,net}`: after fixing YouTube or WARP code here, run
+its `scripts/sync-shared.sh`.
 
 ### Pulling in port fixes
 
@@ -43,10 +37,8 @@ on the next `make build`.
 git fetch upstream && git merge upstream/main
 ```
 
-> [!IMPORTANT]
-> **This repository contains no Samsung code.** It holds only the build scripts, the patches and
-> the compatibility shim. To build the app you need the original files from a device or firmware
-> you own. The APK you build is for your own use: don't redistribute it.
+Port fixes land in the same `app/` files the added features changed, so a merge can stop with
+conflicts in `app/`. Resolve them by keeping both changes.
 
 ## Port features
 
@@ -67,34 +59,18 @@ Music.
 - Linux or macOS with `bash`, `make`, `curl`, Python 3, JDK 11+
 - Android SDK with build-tools 36 and a platform (default `android-37.0`), at `$ANDROID_HOME`
   (default `~/Android/Sdk`)
-- `adb`, and the source device: a Galaxy Grand Prime / Core Prime family phone on Android 4.4
-  with the stock Music app (`SamsungMusic_20_ESS`)
+- `adb` to install it
 
 ## Building
 
 ```sh
 make tools                 # download the pinned apktool / baksmali (checksummed)
-make pull SERIAL=<serial>  # copy the app, its odex and the framework from the old phone
-make prepare               # decode + deodex into work/app
-make build                 # patch and build build/Sori.apk
-make install SERIAL=<serial-of-new-phone>
+make build                 # build build/Sori.apk from app/, shim/ and java/
+make install SERIAL=<serial-of-phone>
 ```
 
 `make help` lists every target. The first build creates a signing key in `keys/`. Keep it:
 updates install over the existing app only when signed with the same key.
-
-### Getting the input files
-
-`make pull` needs the old phone with USB debugging on. It writes:
-
-| Path | What |
-| --- | --- |
-| `input/app/SamsungMusic_20_ESS.{apk,odex}` | the stock app (resources) and its optimised code |
-| `input/framework/` | the device framework: boot classpath odex files, `samsung_library_music_ess`, framework resources |
-| `input/bootclasspath.txt` | the device's `$BOOTCLASSPATH` |
-
-You can also extract the same files from a stock firmware image. Other models or firmware
-versions may work if they ship the same app. Adjust `config/device.conf`.
 
 ## First launch
 
@@ -111,40 +87,41 @@ playlists to the app that created them).
 
 ## How it works
 
-`prepare` decodes the resources with apktool and deodexes the app with baksmali. It then merges
-in Samsung's music library, which on the phone lived in the framework.
+- **[`app/`](app/)** is the ported app as apktool source: `AndroidManifest.xml`, `res/` and
+  `smali/`. It is Samsung's app with Samsung's music library merged in, with the added features
+  built in, already patched for current Android: new package name, target SDK 24, framework calls redirected to the shim,
+  screen-size resources, a two-pane landscape player, and fixes found on modern Android.
+  Change the app by editing these files directly.
+- **[`shim/`](shim/)** is our Java compatibility layer (`com.sori.shim`). It covers MediaStore
+  differences, playlists, media buttons via a real `MediaSession`, permissions and Samsung
+  feature flags.
+- **[`java/`](java/)** is the sori-plus code (`com.sori.plus`): YouTube Music streaming,
+  playlists, lyrics, downloads and imports. The calls into it are already in `app/smali`.
+- **`make build`** compiles the shim and `java/`, converts them to smali, adds them to a copy of
+  `app/`, then assembles, aligns and signs the APK.
 
-`build` then runs these steps, all idempotent:
-
-1. **`scripts/patch/rewrite_smali.py`** redirects calls to TouchWiz-only, removed or hidden
-   Android APIs to static replacements in the shim (`com.sori.shim.S`).
-2. **`scripts/patch/patch_project.py`** updates the manifest: new package and provider
-   authorities, target SDK 24, modern permissions, and a launcher activity that requests runtime
-   permissions.
-3. **`scripts/patch/screen_sizes.py`** generates size-based resources for the full player, and
-   **`scripts/patch/landscape_player.py`** replaces the landscape player with a two-pane layout.
-4. **`scripts/patch/fixes.py`** applies targeted smali fixes found while running the app on
-   modern Android. Each one fails the build if its target code isn't found.
-5. **`shim/`** is the Java compatibility layer: it is compiled, converted to smali and added to
-   the app. It covers MediaStore differences, playlists, media buttons and Samsung feature flags.
+`app/` was originally made by decoding and deodexing the stock app from the phone and running
+patch scripts over it, then the sori-plus feature patches. Those scripts are in the git history,
+before `app/` was added.
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design decisions and
-[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for testing and adding patches.
+[docs/DEVELOPMENT.md](docs/DEVELOPMENT.md) for testing and making changes.
 
 ## Known issues
 
-- The landscape full player shows no album art, and a suggestions panel overlaps the lyrics.
 - Lyrics are read only from ID3v2.3 tags. The original app was the same.
 - SoundAlive opens the system equalizer: Samsung's effects engine isn't available.
 - Years list: untagged tracks are grouped under "0".
 
 ## License
 
-The scripts and shim in this repository are licensed under the [GNU GPL v3](LICENSE).
-The license doesn't cover Samsung's app, which isn't part of this repository.
+Our own work in this repository (`shim/`, `java/`, `scripts/`, the docs, and our changes to the
+app) is
+licensed under the [GNU GPL v3](LICENSE). Samsung's app in `app/` isn't ours to license: it stays
+Samsung's property and isn't covered by the GPL.
 
 ## Legal
 
 Samsung, Galaxy and the Music app are trademarks and property of Samsung Electronics. This project
-is not affiliated with or endorsed by Samsung. It distributes no Samsung code or resources, and
-`.gitignore` keeps `input/`, `work/` and `build/` out of version control.
+is not affiliated with or endorsed by Samsung. This repository includes Samsung's app for the
+owner's personal use: keep it private.

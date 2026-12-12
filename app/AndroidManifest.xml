@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.sec.android.app.music">
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.ACCESS_DRM"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BROADCAST_STICKY"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.INTERNET"/><uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/><application android:allowBackup="true" android:hardwareAccelerated="true" android:icon="@mipmap/music_icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.samsung.musicplus.MusicApplication" android:taskAffinity="samsung.task.music" android:theme="@style/FullScreen">
+        <meta-data android:name="samsung.settings.reading_default_addtolist " android:value="true"/>
+        <meta-data android:name="android.nfc.disable_beam_default" android:value="true"/>
+        <receiver android:exported="true" android:name="com.samsung.musicplus.provider.MusicSyncReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_UNMOUNTED"/>
+                <action android:name="android.intent.action.MEDIA_EJECT"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.samsung.musicplus.action.START_SYNC_MUSICSQUARE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.samsung.musicplus.provider.MusicSyncService" android:process=":provider"/>
+        <provider android:authorities="com.sori.music.library.store;com.sori.music.library;com.sori.music.library.albumart" android:exported="false" android:name="com.samsung.musicplus.provider.MusicPlusProvider" android:process=":provider"/>
+        <provider android:authorities="com.sori.music.library.MusicSearchProvider" android:exported="true" android:name="com.samsung.musicplus.provider.MusicSearchProvider" android:process=":provider">
+            <path-permission android:pathPrefix="/search_suggest_query" android:readPermission="android.permission.GLOBAL_SEARCH"/>
+            <path-permission android:pathPrefix="/search_suggest_regex_query" android:readPermission="android.permission.GLOBAL_SEARCH"/>
+            <path-permission android:pathPrefix="/search_suggest_tag_query" android:readPermission="android.permission.GLOBAL_SEARCH"/>
+        </provider>
+        <service android:exported="false" android:name="com.samsung.musicplus.service.PlayerService" android:process=":service">
+            <intent-filter>
+                <action android:name="com.samsung.musicplus.action.SERVICE_COMMAND"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="true" android:name="com.samsung.musicplus.service.MediaButtonReceiver" android:process=":service">
+            <intent-filter>
+                <action android:name="com.sec.android.app.music.musicservicecommand.play"/>
+                <action android:name="com.sec.android.app.music.musicservicecommand.pause"/>
+                <action android:name="com.sec.android.app.music.musicservicecommand.playprevious"/>
+                <action android:name="com.sec.android.app.music.musicservicecommand.playnext"/>
+                <action android:name="android.intent.action.MEDIA_BUTTON"/>
+                <action android:name="android.intent.action.MUSIC_BUTTON"/>
+                <action android:name="com.samsung.android.intent.action.MEDIA_BUTTON"/>
+                <action android:name="com.samsung.musicplus.intent.action.PLAY_CONTENTS"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.sec.android.app.music.appwidget.MusicAppWidgetProvider" android:process=":service">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_SCANNER_FINISHED"/>
+                <data android:scheme="file"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/music_widget_info"/>
+        </receiver>
+        <service android:exported="false" android:name="com.sec.android.app.music.appwidget.WidgetListService" android:permission="android.permission.BIND_REMOTEVIEWS" android:process=":service"/>
+        <activity android:exported="true" android:label="@string/app_name" android:name="com.sori.shim.LauncherActivity" android:taskAffinity="samsung.task.music" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:label="@string/app_name" android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity" android:theme="@style/FullScreen.Main" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <action android:name="android.intent.action.MUSIC_PLAYER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.sec.android.app.music.MusicActionTabActivity" android:targetActivity="com.samsung.musicplus.MusicMainActivity"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.samsung.musicplus.DummyActivity" android:noHistory="true" android:theme="@style/NoDisplay"/>
+        <activity android:launchMode="singleTask" android:name="com.samsung.musicplus.ActivityLauncher" android:noHistory="true" android:theme="@style/DummyStyle">
+            <meta-data android:name="android.app.searchable" android:resource="@xml/searchable"/>
+        </activity>
+        <activity android:exported="false" android:label="@string/tts_music_player" android:name="com.samsung.musicplus.player.PlayerActivity" android:theme="@style/NoActionBar.FullScreen" android:windowSoftInputMode="adjustNothing"/>
+        <activity android:exported="false" android:name="com.samsung.musicplus.settings.SoundAliveSetting"/>
+        <activity android:exported="false" android:name="com.samsung.musicplus.contents.TrackActivity" android:theme="@style/FullScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:exported="false" android:name="com.samsung.musicplus.contents.extra.MusicSelectListTabActivity" android:theme="@style/FullScreen.Selection"/>
+        <activity android:exported="false" android:name="com.samsung.musicplus.contents.extra.MusicSelectListActivity" android:theme="@style/FullScreen"/>
+        <activity android:exported="false" android:name="com.samsung.musicplus.contents.extra.ReorderListActivity" android:theme="@style/FullScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.contents.search.QueryBrowserActivity" android:theme="@style/FullScreen" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.SEARCH"/>
+                <action android:name="android.intent.action.MEDIA_SEARCH"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:exported="false" android:label="@string/menu_details" android:name="com.samsung.musicplus.mediainfo.MediaInfoActivity" android:theme="@style/FullScreen"/>
+        <activity android:exported="false" android:launchMode="singleTop" android:name="com.samsung.musicplus.dialog.LowBatteryPopup" android:theme="@style/FullScreen.Transparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:label="@string/settings" android:name="com.samsung.musicplus.settings.PlayerSettingActivity" android:theme="@style/FullScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:name="com.samsung.musicplus.settings.MyMusicMenuReorderActivity" android:theme="@style/FullScreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.samsung.musicplus.player.SetAsActivity" android:theme="@style/FullScreen.CancelDone"/>
+    <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.sori.plus.ui.OnlineActivity" android:theme="@style/FullScreen" android:windowSoftInputMode="adjustResize"/><provider android:authorities="com.sori.music.playlists" android:exported="false" android:name="com.sori.plus.PlaylistProvider" android:process=":provider"/></application>
+</manifest>

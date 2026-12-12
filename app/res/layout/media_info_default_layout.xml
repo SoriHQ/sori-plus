@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="13.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="16.0dip" android:paddingEnd="16.0dip">
+        <ImageView android:id="@id/media_info_album_image" android:layout_width="@dimen/media_info_default_album_size" android:layout_height="@dimen/media_info_default_album_size" android:layout_marginBottom="7.0dip" android:scaleType="fitXY" />
+        <include android:id="@id/title" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/artist" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/album" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/track_length" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/genre" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/recoding_date" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/track_number" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/format" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/bit_depth" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/sampling_rate" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/size" layout="@layout/media_info_default_text_item" />
+        <include android:id="@id/path" layout="@layout/media_info_default_text_item" />
+    </LinearLayout>
+</ScrollView>

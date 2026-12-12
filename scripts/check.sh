@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Checks that need no Samsung files (used by CI): compile the shim against the Android SDK and
-# syntax-check the patch and helper scripts.
+# Quick checks (also run by CI): compile the shim and java/ against the Android SDK and
+# syntax-check the helper scripts. The APK itself is built by scripts/build.sh.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -12,12 +12,12 @@ else  # newest installed platform
 fi
 [ -f "$AJ" ] || { echo "no android.jar under $SDK/platforms (set ANDROID_HOME / PLATFORM)" >&2; exit 1; }
 
-echo "== shim (against $AJ)"
+echo "== shim + java/ (against $AJ)"
 out=$(mktemp -d); trap 'rm -rf "$out"' EXIT
-javac -source 8 -target 8 -bootclasspath "$AJ" -Xlint:-options -nowarn -d "$out" $(find shim/src -name '*.java')
+javac -source 8 -target 8 -bootclasspath "$AJ" -Xlint:-options -nowarn -d "$out" $(find shim/src java -name '*.java')
 
 echo "== python"
-python3 -m py_compile scripts/*.py scripts/patch/*.py scripts/dev/*.py features/*/patch.py
+python3 -m py_compile scripts/dev/*.py
 
 echo "== shell"
 for f in scripts/*.sh scripts/dev/*.sh; do bash -n "$f"; done

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="false"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@drawable/music_library_tracks_now_playing_01" />
+    <item android:duration="200" android:drawable="@drawable/music_library_tracks_now_playing_02" />
+    <item android:duration="200" android:drawable="@drawable/music_library_tracks_now_playing_03" />
+</animation-list>

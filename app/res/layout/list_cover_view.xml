@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/list_cover_view_layout" android:background="@color/winset_color" android:paddingTop="@dimen/list_cover_view_padding_top" android:paddingBottom="@dimen/list_cover_view_padding_bottom" android:focusable="true" android:layout_width="fill_parent" android:layout_height="@dimen/list_cover_view_hieght" android:paddingStart="@dimen/list_cover_view_padding_left" android:paddingEnd="@dimen/list_cover_view_padding_right"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/list_cover_view_album" />
+    <include layout="@layout/list_cover_view_text" />
+</LinearLayout>
