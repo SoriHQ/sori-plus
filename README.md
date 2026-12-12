@@ -7,10 +7,6 @@ port: everything under "Port features" also applies here.
 Builds install as the same app as sori (`com.sori.music`), so with the same signing key they
 update it in place and keep your library, playlists and play counts.
 
-> [!IMPORTANT]
-> **This repository contains Samsung's app** (its code in `app/smali` and its resources in
-> `app/res`). Keep the repository private, and don't redistribute it or the APKs built from it.
-
 ## Added features
 
 | Feature | What it does |
@@ -123,5 +119,4 @@ Samsung's property and isn't covered by the GPL.
 ## Legal
 
 Samsung, Galaxy and the Music app are trademarks and property of Samsung Electronics. This project
-is not affiliated with or endorsed by Samsung. This repository includes Samsung's app for the
-owner's personal use: keep it private.
+is not affiliated with or endorsed by Samsung.
