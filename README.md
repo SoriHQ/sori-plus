@@ -1,7 +1,7 @@
 # sori-plus
 
 Samsung's 2014 **Music** app (Galaxy Grand Prime / Core Prime), ported to current Android
-**with extra features**. This is a fork of [sori](https://github.com/akkun64/sori), the faithful
+**with extra features**. This is a fork of [sori](https://github.com/SoriHQ/sori), the faithful
 port: everything under "Port features" also applies here.
 
 Builds install as the same app as sori (`com.sori.music`), so with the same signing key they
@@ -22,7 +22,7 @@ update it in place and keep your library, playlists and play counts.
 
 ### Desktop version
 
-[sori-desktop](https://github.com/akkun64/sori-desktop) is Sori for Linux: a desktop player in
+[sori-desktop](https://github.com/SoriHQ/sori-desktop) is Sori for Linux: a desktop player in
 the phone app's style with your local music, YouTube Music, synced lyrics and offline downloads.
 It keeps a copy of `java/com/sori/plus/{yt,net}`: after fixing YouTube or WARP code here, run
 its `scripts/sync-shared.sh`.
