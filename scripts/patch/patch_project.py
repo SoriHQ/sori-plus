@@ -5,9 +5,9 @@ Usage: patch_project.py <apktool_project_dir>
 """
 import os, re, sys
 
-NEW_PKG = 'com.sec.android.app.music.legacy'
+NEW_PKG = 'com.sori.music'
 OLD_AUTH = 'com.samsung.musicplus'
-NEW_AUTH = 'com.sec.android.app.music.legacy.musicplus'
+NEW_AUTH = 'com.sori.music.library'
 MIN_SDK, TARGET_SDK = 24, 24
 
 root = sys.argv[1]
@@ -56,19 +56,19 @@ mf = mf.replace('''                <category android:name="android.intent.catego
 if 'android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity"' not in mf:
     mf = mf.replace('android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity"',
                     'android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity"')
-if 'com.musicport.shim.LauncherActivity' not in mf:
+if 'com.sori.shim.LauncherActivity' not in mf:
     mf = mf.replace('        <activity android:label="@string/app_name" android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity"',
-                    '''        <activity android:exported="true" android:label="@string/app_name" android:name="com.musicport.shim.LauncherActivity" android:taskAffinity="samsung.task.music" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+                    '''        <activity android:exported="true" android:label="@string/app_name" android:name="com.sori.shim.LauncherActivity" android:taskAffinity="samsung.task.music" android:theme="@android:style/Theme.Translucent.NoTitleBar">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN"/>
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
         </activity>
         <activity android:label="@string/app_name" android:exported="true" android:launchMode="singleTop" android:name="com.samsung.musicplus.MusicMainActivity"''')
-assert 'com.musicport.shim.LauncherActivity' in mf, 'launcher insertion failed'
+assert 'com.sori.shim.LauncherActivity' in mf, 'launcher insertion failed'
 # No noHistory: the launcher may wait for a system dialog's result (it finishes itself anyway).
-mf = mf.replace('android:name="com.musicport.shim.LauncherActivity" android:noHistory="true" ',
-                'android:name="com.musicport.shim.LauncherActivity" ')
+mf = mf.replace('android:name="com.sori.shim.LauncherActivity" android:noHistory="true" ',
+                'android:name="com.sori.shim.LauncherActivity" ')
 
 # 7. Components with intent filters but no explicit android:exported (required on newer targets).
 def add_exported(m):
@@ -77,8 +77,8 @@ def add_exported(m):
 mf = re.sub(r'<(receiver|activity)(?=[^>]*android:name="(com.samsung.musicplus.provider.MusicSyncReceiver|'
             r'com.samsung.musicplus.contents.search.QueryBrowserActivity)")[^>]*>', add_exported, mf)
 
-# Optional debuggable build for inspecting the app's databases (MUSICPORT_DEBUG=1 ./build.sh).
-if os.environ.get('MUSICPORT_DEBUG') == '1':
+# Optional debuggable build for inspecting the app's databases (SORI_DEBUG=1 ./build.sh).
+if os.environ.get('SORI_DEBUG') == '1':
     if 'android:debuggable=' not in mf:
         mf = mf.replace('<application ', '<application android:debuggable="true" ', 1)
 else:
@@ -113,4 +113,14 @@ for d in [os.path.join(root, 'res', 'xml'), os.path.join(root, 'smali')]:
             if t != s:
                 open(p, 'w', encoding='utf-8').write(t)
                 n += 1
+# 10. App name: "Sori" in every language (the launcher label and the main screen title).
+APP_NAME = 'Sori'
+for d in os.listdir(os.path.join(root, 'res')):
+    p = os.path.join(root, 'res', d, 'strings.xml')
+    if d.startswith('values') and os.path.isfile(p):
+        s = open(p, encoding='utf-8').read()
+        t = re.sub(r'<string name="app_name">[^<]*</string>', '<string name="app_name">%s</string>' % APP_NAME, s)
+        if t != s:
+            open(p, 'w', encoding='utf-8').write(t)
+
 print('manifest + apktool.yml patched; authority strings fixed in %d files' % n)

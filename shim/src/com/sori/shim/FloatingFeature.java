@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 /** Stand-in for com.samsung.android.feature.FloatingFeature: every Samsung feature flag is off. */
 public final class FloatingFeature {

@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 import android.content.ComponentName;
 import android.content.Context;
@@ -46,7 +46,7 @@ public final class MediaBridge {
         if (sSession == null) {
             Context c = context();
             if (c == null) return null;
-            sSession = new MediaSession(c, "MusicLegacy");
+            sSession = new MediaSession(c, "Sori");
             sSession.setFlags(MediaSession.FLAG_HANDLES_MEDIA_BUTTONS
                     | MediaSession.FLAG_HANDLES_TRANSPORT_CONTROLS);
             sSession.setCallback(new Callback(), new Handler(Looper.getMainLooper()));

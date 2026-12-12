@@ -34,8 +34,8 @@ make debug && make install SERIAL=emulator-5554 && make run SERIAL=emulator-5554
 ```
 
 - `make debug` makes the app debuggable, so you can inspect its database:
-  `adb shell run-as com.sec.android.app.music.legacy sqlite3 databases/musicplus.db`
-- App log tags: `MusicUi`, `MusicProvider`, `MusicLyric`; shim log tag: `musicport`.
+  `adb shell run-as com.sori.music sqlite3 databases/musicplus.db`
+- App log tags: `MusicUi`, `MusicProvider`, `MusicLyric`; shim log tag: `sori`.
 - Crashes: `adb logcat -b crash`.
 
 ### Adding a fix
@@ -63,7 +63,7 @@ An Android Studio emulator (Google APIs, current Android) works well. Push some 
 ```sh
 make install SERIAL=emulator-5554
 for p in READ_EXTERNAL_STORAGE WRITE_EXTERNAL_STORAGE READ_PHONE_STATE POST_NOTIFICATIONS; do
-  adb -s emulator-5554 shell pm grant com.sec.android.app.music.legacy android.permission.$p
+  adb -s emulator-5554 shell pm grant com.sori.music android.permission.$p
 done
 scripts/dev/smoke.sh emulator-5554      # launch, report crashes and on-screen text
 ```

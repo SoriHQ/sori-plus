@@ -13,7 +13,7 @@ samsung_library_music_ess.odex ─────▶ work/smali_lib ┴─merge─�
             shim/ (Java) ─javac─d8─baksmali─────────────┤
             scripts/patch/*.py ─────────────────────────┤
                                                         ▼
-                                          apktool b ─ zipalign ─ apksigner ─▶ MusicLegacy.apk
+                                          apktool b ─ zipalign ─ apksigner ─▶ Sori.apk
 ```
 
 - **Deodexing.** The app shipped as a KitKat (Dalvik) odex, optimised against the phone's
@@ -29,7 +29,7 @@ samsung_library_music_ess.odex ─────▶ work/smali_lib ┴─merge─�
 ## Compatibility shim
 
 Framework APIs that are TouchWiz-only, removed or hidden are rewritten by `rewrite_smali.py` to
-static methods in `com.musicport.shim.S`. They are named `<Owner>_<member>`, and instance
+static methods in `com.sori.shim.S`. They are named `<Owner>_<member>`, and instance
 methods take the receiver as their first argument. Most become a safe default or a public
 equivalent. Some do real work:
 

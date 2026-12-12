@@ -1,11 +1,11 @@
-# musicport-plus
+# sori-plus
 
 Samsung's 2014 **Music** app (Galaxy Grand Prime / Core Prime), ported to current Android
-**with extra features**. This is a fork of [musicport](https://github.com/akkun64/musicport),
+**with extra features**. This is a fork of [sori](https://github.com/akkun64/sori),
 the faithful port: everything below "Features" also applies here, and features are layered on
 top as self-contained folders in [`features/`](features/).
 
-Builds install as the same app as musicport (`com.sec.android.app.music.legacy`), so with the
+Builds install as the same app as sori (`com.sori.music`), so with the
 same signing key they update it in place and keep your library, playlists and play counts.
 
 ## Added features
@@ -15,6 +15,12 @@ same signing key they update it in place and keep your library, playlists and pl
 | [dark-theme](features/dark-theme/) | Dark library, settings and dialogs (the player was already dark) |
 
 Turn features on or off in [`features/enabled.txt`](features/enabled.txt), then `make build`.
+
+### Desktop version
+
+[`desktop/`](desktop/) is Sori for Linux: a desktop player in the phone app's style with your
+local music, YouTube Music, synced lyrics and offline downloads. It reuses the streaming
+feature's YouTube code. See [desktop/README.md](desktop/README.md).
 
 ### Writing a feature
 
@@ -53,7 +59,7 @@ Everything in the original app works on the phones tested so far (Android 15 and
 - The original 3×1 home-screen widget
 - Full player scaled to today's taller screens
 
-The ported app installs as `com.sec.android.app.music.legacy`, alongside any current Samsung
+The ported app installs as `com.sori.music`, alongside any current Samsung
 Music.
 
 ## Requirements
@@ -70,7 +76,7 @@ Music.
 make tools                 # download the pinned apktool / baksmali (checksummed)
 make pull SERIAL=<serial>  # copy the app, its odex and the framework from the old phone
 make prepare               # decode + deodex into work/app
-make build                 # patch and build build/MusicLegacy.apk
+make build                 # patch and build build/Sori.apk
 make install SERIAL=<serial-of-new-phone>
 ```
 
@@ -111,7 +117,7 @@ in Samsung's music library, which on the phone lived in the framework.
 `build` then runs these steps, all idempotent:
 
 1. **`scripts/patch/rewrite_smali.py`** redirects calls to TouchWiz-only, removed or hidden
-   Android APIs to static replacements in the shim (`com.musicport.shim.S`).
+   Android APIs to static replacements in the shim (`com.sori.shim.S`).
 2. **`scripts/patch/patch_project.py`** updates the manifest: new package and provider
    authorities, target SDK 24, modern permissions, and a launcher activity that requests runtime
    permissions.

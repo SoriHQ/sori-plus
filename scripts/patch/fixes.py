@@ -32,13 +32,13 @@ FIXES = [
      '''    const-string v1, "com.sec.android.app.music"
 
     const-class v2, Lcom/samsung/musicplus/service/MediaButtonReceiver;''',
-     '''    const-string v1, "com.sec.android.app.music.legacy"
+     '''    const-string v1, "com.sori.music"
 
     const-class v2, Lcom/samsung/musicplus/service/MediaButtonReceiver;''',
      'package rename: media button receiver'),
     ('com/samsung/musicplus/util/UiUtils.smali',
      '''.field public static final PACKAGE_NAME:Ljava/lang/String; = "com.sec.android.app.music"''',
-     '''.field public static final PACKAGE_NAME:Ljava/lang/String; = "com.sec.android.app.music.legacy"''',
+     '''.field public static final PACKAGE_NAME:Ljava/lang/String; = "com.sori.music"''',
      'package rename: UiUtils.PACKAGE_NAME'),
     # baksmali couldn't resolve one odexed (quickened) call and left a throw; it is View.getId()
     # on the fragment's parent view (support library, FragmentActivity.onCreateView).
@@ -132,11 +132,11 @@ FIXES = [
     # Composer/year lists were Samsung MediaProvider views; serve them from the app's own provider.
     ('com/samsung/musicplus/util/ListUtils.smali',
      'const-string v0, "content://media/external/audio/media/music_composers"',
-     'const-string v0, "content://com.sec.android.app.music.legacy.musicplus/audio/music_composers"',
+     'const-string v0, "content://com.sori.music.library/audio/music_composers"',
      'composers list: own provider'),
     ('com/samsung/musicplus/util/ListUtils.smali',
      'const-string v0, "content://media/external/audio/media/music_years"',
-     'const-string v0, "content://com.sec.android.app.music.legacy.musicplus/audio/music_years"',
+     'const-string v0, "content://com.sori.music.library/audio/music_years"',
      'years list: own provider'),
     # Modern MediaProvider uses strict SQL: double-quoted strings are identifiers, not literals.
     ('com/samsung/musicplus/util/UiUtils.smali',
@@ -169,11 +169,11 @@ FIXES = [
 
     move-result v13
 
-    if-eqz v13, :musicport_search_nonempty
+    if-eqz v13, :sori_search_nonempty
 
     const-string v3, "1"
 
-    :musicport_search_nonempty
+    :sori_search_nonempty
     sget-object v13, Lcom/samsung/musicplus/provider/MusicProvider;->SEARCH_QUERY_FORMAT:Ljava/lang/String;
 ''', 'search SQL: empty filter'),
     # MediaStore's title/artist/album keys are hex strings nowadays; the app's search matches keys
@@ -183,7 +183,7 @@ FIXES = [
     return-object v4
 ''',
      '''    :cond_1da
-    invoke-static {v4}, Lcom/musicport/shim/S;->Media_fixKeys(Landroid/content/ContentValues;)V
+    invoke-static {v4}, Lcom/sori/shim/S;->Media_fixKeys(Landroid/content/ContentValues;)V
 
     return-object v4
 ''', 'sync: app-style collation keys'),
@@ -191,7 +191,7 @@ FIXES = [
     ('com/samsung/musicplus/widget/fragment/CommonListFragment.smali',
      '''    invoke-direct/range {v0 .. v6}, Landroid/content/CursorLoader;-><init>(Landroid/content/Context;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
 ''',
-     '''    invoke-static {v2, v3}, Lcom/musicport/shim/S;->MediaStore_fixProjection(Landroid/net/Uri;[Ljava/lang/String;)[Ljava/lang/String;
+     '''    invoke-static {v2, v3}, Lcom/sori/shim/S;->MediaStore_fixProjection(Landroid/net/Uri;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object v3
 
@@ -205,7 +205,7 @@ FIXES = [
 ''',
      '''    check-cast v7, Landroid/net/Uri;
 
-    invoke-static {v7}, Lcom/musicport/shim/S;->SetAs_publicUri(Landroid/net/Uri;)Landroid/net/Uri;
+    invoke-static {v7}, Lcom/sori/shim/S;->SetAs_publicUri(Landroid/net/Uri;)Landroid/net/Uri;
 
     move-result-object v7
 
@@ -242,7 +242,7 @@ def apply_scoped(root):
 
 
 # Whole-method replacements: (file, exact .method line, new body without .method/.end lines, reason).
-AUTH_URI = 'content://com.sec.android.app.music.legacy.musicplus'
+AUTH_URI = 'content://com.sori.music.library'
 
 
 def _uri_body(uri):
@@ -314,26 +314,26 @@ INSERTS = [
     # own provider passes the projection straight to SQLite, so turn them into aggregates there.
     ('com/samsung/musicplus/provider/MusicProvider.smali',
      '.method public query(Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;',
-     '''    invoke-static/range {p1 .. p2}, Lcom/musicport/shim/S;->MusicProvider_fixProjection(Landroid/net/Uri;[Ljava/lang/String;)[Ljava/lang/String;
+     '''    invoke-static/range {p1 .. p2}, Lcom/sori/shim/S;->MusicProvider_fixProjection(Landroid/net/Uri;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p2
 
 
-    invoke-static/range {p0 .. p5}, Lcom/musicport/shim/S;->MusicProvider_extraQuery(Landroid/content/ContentProvider;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
+    invoke-static/range {p0 .. p5}, Lcom/sori/shim/S;->MusicProvider_extraQuery(Landroid/content/ContentProvider;Landroid/net/Uri;[Ljava/lang/String;Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)Landroid/database/Cursor;
 
     move-result-object v3
 
-    if-eqz v3, :musicport_no_extra_query
+    if-eqz v3, :sori_no_extra_query
 
     return-object v3
 
-    :musicport_no_extra_query
+    :sori_no_extra_query
 
 ''', 'own provider: computed album/artist columns'),
     # Album ids reach the art loader truncated to int in many places; restore the 64-bit id.
     ('com/samsung/musicplus/util/AlbumArtUtils.smali',
      '.method private static getArtworkQuickInternal(Landroid/content/Context;Landroid/net/Uri;JII)Landroid/graphics/Bitmap;',
-     '''    invoke-static/range {p2 .. p3}, Lcom/musicport/shim/S;->Album_fullId(J)J
+     '''    invoke-static/range {p2 .. p3}, Lcom/sori/shim/S;->Album_fullId(J)J
 
     move-result-wide p2
 

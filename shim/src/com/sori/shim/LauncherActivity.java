@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 import android.Manifest;
 import android.app.Activity;
@@ -171,7 +171,7 @@ public class LauncherActivity extends Activity {
 
     /** Ask once to enable notifications (playback controls); Android won't prompt this old-target app itself. */
     private void maybeAskNotifications() {
-        SharedPreferences prefs = getSharedPreferences("musicport", MODE_PRIVATE);
+        SharedPreferences prefs = getSharedPreferences("sori", MODE_PRIVATE);
         NotificationManager nm = getSystemService(NotificationManager.class);
         if (android.os.Build.VERSION.SDK_INT < 33 || nm == null || nm.areNotificationsEnabled()
                 || prefs.getBoolean("asked_notifications", false)) {

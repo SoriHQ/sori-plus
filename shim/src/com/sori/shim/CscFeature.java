@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 /** Stand-in for com.sec.android.app.CscFeature (carrier customisation): everything off / 0. */
 public final class CscFeature {

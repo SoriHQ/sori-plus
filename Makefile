@@ -1,7 +1,7 @@
 # Samsung Music (2014) port for current Android. See README.md.
 SERIAL ?=
 ADB := adb $(if $(SERIAL),-s $(SERIAL))
-PKG := com.sec.android.app.music.legacy
+PKG := com.sori.music
 
 .PHONY: help tools pull prepare build debug install run clean distclean check
 
@@ -9,7 +9,7 @@ help:
 	@echo "make tools      download the pinned apktool/baksmali into tools/"
 	@echo "make pull       copy the stock app + framework from a connected device into input/"
 	@echo "make prepare    decode and deodex input/ into work/app"
-	@echo "make build      patch work/app and build build/MusicLegacy.apk"
+	@echo "make build      patch work/app and build build/Sori.apk"
 	@echo "make debug      same, but debuggable (adb run-as can read the app's database)"
 	@echo "make install    install the APK on a device (SERIAL=<adb serial> to pick one)"
 	@echo "make run        launch the app on the device"
@@ -29,13 +29,13 @@ build:
 	scripts/build.sh
 
 debug:
-	MUSICPORT_DEBUG=1 scripts/build.sh
+	SORI_DEBUG=1 scripts/build.sh
 
 install:
-	$(ADB) install -r build/MusicLegacy.apk
+	$(ADB) install -r build/Sori.apk
 
 run:
-	$(ADB) shell am start -n $(PKG)/com.musicport.shim.LauncherActivity
+	$(ADB) shell am start -n $(PKG)/com.sori.shim.LauncherActivity
 
 check:
 	scripts/check.sh

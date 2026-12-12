@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 /** Stand-in for Samsung's android.media.RemoteControlClient$OnCommandSetListener (never invoked). */
 public interface RemoteControlClient_OnCommandSetListener {

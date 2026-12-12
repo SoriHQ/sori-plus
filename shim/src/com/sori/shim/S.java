@@ -1,4 +1,4 @@
-package com.musicport.shim;
+package com.sori.shim;
 
 import android.app.Notification;
 import android.app.PendingIntent;
@@ -243,7 +243,7 @@ public final class S {
 
     // ---- android.provider.MediaStore.Audio.Playlists.Members ----
     /** Playlists live in the app's own provider in the port; same "move" protocol as MediaStore. */
-    public static final String OWN_AUTHORITY = "com.sec.android.app.music.legacy.musicplus";
+    public static final String OWN_AUTHORITY = "com.sori.music.library";
 
     public static boolean Members_moveItem(ContentResolver res, long playlistId, int from, int to) {
         if (android.provider.MediaStore.Audio.Playlists.Members.moveItem(res, playlistId, from, to)) return true;
@@ -303,12 +303,12 @@ public final class S {
 
     public static void RingtoneManager_setActualDefaultRingtoneUri(Context ctx, int type, Uri uri) {
         uri = SetAs_publicUri(uri);
-        android.util.Log.d("musicport", "set default ringtone type " + type + " -> " + uri);
+        android.util.Log.d("sori", "set default ringtone type " + type + " -> " + uri);
         if (!canWriteSettings(ctx)) return;
         try {
             android.media.RingtoneManager.setActualDefaultRingtoneUri(ctx, type, uri);
         } catch (SecurityException e) {
-            android.util.Log.w("musicport", "set ringtone denied", e);
+            android.util.Log.w("sori", "set ringtone denied", e);
         }
     }
 
@@ -317,7 +317,7 @@ public final class S {
         try {
             return android.provider.Settings.System.putString(res, name, value);
         } catch (RuntimeException e) {
-            android.util.Log.w("musicport", "Settings.System.putString(" + name + ") denied", e);
+            android.util.Log.w("sori", "Settings.System.putString(" + name + ") denied", e);
             return false;
         }
     }
@@ -330,7 +330,7 @@ public final class S {
 
     private static void logWrite(String op, Uri uri, String where, int n) {
         if (uri != null && "media".equals(uri.getAuthority())) {
-            android.util.Log.d("musicport", op + " " + uri + (where != null ? " where " + where : "") + " -> " + n);
+            android.util.Log.d("sori", op + " " + uri + (where != null ? " where " + where : "") + " -> " + n);
         }
     }
 
@@ -378,7 +378,7 @@ public final class S {
                 else keep.add(c.getLong(1));
             }
         } catch (RuntimeException e) {
-            android.util.Log.w("musicport", "member lookup failed", e);
+            android.util.Log.w("sori", "member lookup failed", e);
             return 0;
         }
         if (removed == 0) return 0;
@@ -440,7 +440,7 @@ public final class S {
             res.notifyChange(Uri.parse("content://media/external/audio/playlists"), null);
             return true;
         } catch (Exception e) {
-            android.util.Log.w("musicport", "playlist rewrite failed: " + playlistUri, e);
+            android.util.Log.w("sori", "playlist rewrite failed: " + playlistUri, e);
             return false;
         }
     }
@@ -464,7 +464,7 @@ public final class S {
             r = res.insert(uri, oneBasedPlayOrder(uri, values));
         } catch (SecurityException e) {
             if (!isMedia(uri)) throw e;
-            android.util.Log.w("musicport", "insert denied: " + uri, e);
+            android.util.Log.w("sori", "insert denied: " + uri, e);
             return null;
         }
         if (r != null) notifyPlaylists(res, uri);
@@ -482,7 +482,7 @@ public final class S {
             n = res.bulkInsert(uri, values);
         } catch (SecurityException e) {
             if (!isMedia(uri)) throw e;
-            android.util.Log.w("musicport", "bulkInsert denied: " + uri, e);
+            android.util.Log.w("sori", "bulkInsert denied: " + uri, e);
             return 0;
         }
         logWrite("bulkInsert", uri, null, n);
@@ -496,7 +496,7 @@ public final class S {
             n = res.delete(uri, where, args);
         } catch (SecurityException e) {
             if (!isMedia(uri)) throw e;
-            android.util.Log.w("musicport", "delete denied: " + uri, e);
+            android.util.Log.w("sori", "delete denied: " + uri, e);
             return 0;
         }
         logWrite("delete", uri, where, n);
@@ -523,7 +523,7 @@ public final class S {
                 try {
                     n = res.update(ms, flags, null, null);
                 } catch (RuntimeException e) {
-                    android.util.Log.w("musicport", "set-as flags failed for " + ms, e);
+                    android.util.Log.w("sori", "set-as flags failed for " + ms, e);
                 }
                 logWrite("update", ms, null, n);
                 ContentValues rest = new ContentValues(values);
@@ -537,7 +537,7 @@ public final class S {
             n = res.update(uri, values, where, args);
         } catch (SecurityException e) {
             if (!isMedia(uri)) throw e;
-            android.util.Log.w("musicport", "update denied: " + uri, e);
+            android.util.Log.w("sori", "update denied: " + uri, e);
             return 0;
         }
         logWrite("update", uri, where, n);
@@ -610,7 +610,7 @@ public final class S {
             c.setNotificationUri(provider.getContext().getContentResolver(), uri);
             return c;
         } catch (Exception e) {
-            android.util.Log.w("musicport", "extraQuery " + uri, e);
+            android.util.Log.w("sori", "extraQuery " + uri, e);
             return new android.database.MatrixCursor(projection != null ? projection : new String[] {"_id"});
         }
     }
@@ -705,7 +705,7 @@ public final class S {
                 db.endTransaction();
             }
         } catch (RuntimeException e) {
-            android.util.Log.w("musicport", "repairIds", e);
+            android.util.Log.w("sori", "repairIds", e);
         }
     }
 

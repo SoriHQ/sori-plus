@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""Redirect TouchWiz-only / removed / hidden framework references in smali to com.musicport.shim.
+"""Redirect TouchWiz-only / removed / hidden framework references in smali to com.sori.shim.
 
 Usage: rewrite_smali.py <smali_dir>     (idempotent: re-running changes nothing)
 """
 import os, re, sys
 
-SHIM = 'Lcom/musicport/shim/S;'
+SHIM = 'Lcom/sori/shim/S;'
 
 # Whole-class renames (Samsung classes that don't exist on stock Android).
 CLASS_MAP = {
-    'Lcom/samsung/android/feature/FloatingFeature;': 'Lcom/musicport/shim/FloatingFeature;',
-    'Lcom/sec/android/app/CscFeature;': 'Lcom/musicport/shim/CscFeature;',
+    'Lcom/samsung/android/feature/FloatingFeature;': 'Lcom/sori/shim/FloatingFeature;',
+    'Lcom/sec/android/app/CscFeature;': 'Lcom/sori/shim/CscFeature;',
     'Landroid/media/RemoteControlClient$OnCommandSetListener;':
-        'Lcom/musicport/shim/RemoteControlClient_OnCommandSetListener;',
+        'Lcom/sori/shim/RemoteControlClient_OnCommandSetListener;',
 }
 
 # Static calls to classes that are missing/hidden: owner;->name(args)ret -> S;->Simple_name(args)ret
@@ -46,7 +46,7 @@ INSTANCE = {
     ('Landroid/media/MediaRouter;', 'getA2dpRoute', '()Landroid/media/MediaRouter$RouteInfo;'):
         ('MediaRouter', 'Landroid/media/MediaRouter;'),
     ('Landroid/media/RemoteControlClient;', 'setCommandSetListener',
-     '(Lcom/musicport/shim/RemoteControlClient_OnCommandSetListener;)V'):
+     '(Lcom/sori/shim/RemoteControlClient_OnCommandSetListener;)V'):
         ('RemoteControlClient', 'Landroid/media/RemoteControlClient;'),
     ('Landroid/media/RemoteControlClient;', 'setCommandToDisplay', '(II)V'):
         ('RemoteControlClient', 'Landroid/media/RemoteControlClient;'),
@@ -157,7 +157,7 @@ def rewrite_line(line):
 def main(root):
     changed = 0
     for d, _, files in os.walk(root):
-        if os.sep + os.path.join('com', 'musicport') in d:
+        if os.sep + os.path.join('com', 'sori') in d:
             continue
         for f in files:
             if not f.endswith('.smali'):

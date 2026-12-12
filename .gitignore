@@ -8,6 +8,9 @@
 *.vdex
 *.dex
 
+# Desktop app build output
+/desktop/build/
+
 # Downloaded tools (scripts/fetch-tools.sh)
 /tools/
 
